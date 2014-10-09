@@ -8,7 +8,7 @@ CSMClient.exe get https://management.azure.com/subscriptions/{sub}/providers/Mic
 CSMClient.exe get https://management.azure.com/subscriptions/{sub}/providers/Microsoft.Authorization/roleDefinitions?api-version=2014-07-01-preview
 ```
 
-- Listing all role assignments.  This is where each users (principalId) is assigned to role definition for specific resource.
+- Listing all role assignments.  This is where each users (principalId) is assigned to role definition id for specific resource scope.
 ```
 CSMClient.exe get https://management.azure.com/subscriptions/{sub}/providers/Microsoft.Authorization/roleAssignments?api-version=2014-07-01-preview
 ```
