@@ -30,7 +30,7 @@ roleAssignment.json sample:
     "principalId": "150fd6d5-4560-41b7-abe1-f4d5f5504f9f",
     "scope": "/subscriptions/05fe7df8-d95b-426e-becc-f10e6be4430d/resourceGroups/Default-Web-NorthEurope/providers/Microsoft.Web/sites/mysite"
   },
-  "id": "/subscriptions/05fe7df8-d95b-426e-becc-f10e6be4430d/resourceGroups/Default-Web-NorthEurope/providers/Microsoft.Web/sites/suwatchne01/providers/Microsoft.Authorization/roleAssignments/481281AB-E7CE-48A9-A480-DF51581BB847",
+  "id": "/subscriptions/05fe7df8-d95b-426e-becc-f10e6be4430d/resourceGroups/Default-Web-NorthEurope/providers/Microsoft.Web/sites/mysite/providers/Microsoft.Authorization/roleAssignments/481281AB-E7CE-48A9-A480-DF51581BB847",
   "type": "Microsoft.Authorization/roleAssignments",
   "name": "481281AB-E7CE-48A9-A480-DF51581BB847"
 }
