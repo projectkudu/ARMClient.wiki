@@ -1,0 +1,1 @@
+Copy Token to Clipboard
