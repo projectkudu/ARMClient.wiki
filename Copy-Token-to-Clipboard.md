@@ -1,1 +1,4 @@
-Copy Token to Clipboard
+- Copy token to clipboard
+```
+CSMClient.exe token (<tenant>|<subscription>)
+```
