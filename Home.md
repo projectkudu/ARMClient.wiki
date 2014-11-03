@@ -1,4 +1,13 @@
 Welcome to the CSMClient wiki!
 
 - [Login and Acquire Tokens](https://github.com/suwatch/CSMClient/wiki/Login-and-Acquire-Tokens)
+- [Copy Token to Clipboard](https://github.com/suwatch/CSMClient/wiki/Copy-Token-to-Clipboard)
+- TODO: List Tenants
+- TODO: List Subscriptions
+- TODO: List Resource Groups
+- TODO: List/Update Sites
+- TODO: List/Update Config
+- TODO: List/Update AppSettings
+- [Link SourceControl](https://github.com/suwatch/CSMClient/wiki/Link-SourceControl)
+- TODO: Deploy ARM template
 - [Rbac Policy Samples](https://github.com/suwatch/CSMClient/wiki/Rbac-Policy-Samples)
