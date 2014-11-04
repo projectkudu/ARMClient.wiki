@@ -9,12 +9,18 @@ Sample payload.json
 {
   "properties": {
     "RepoUrl": "https://github.com/<user>/<repository>",
-    "IsManualIntegration": true
+    "IsManualIntegration": true,
+    "Branch": "dev" (Optional)
   }
 }
 ```
 
-- Disconnect GitHub deployment from the site
+- Check to see what is currently published to the site 
+```
+CSMClient.exe get "https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/sourceControls/web?api-version=2014-06-01"
+```
+
+- Disconnect manual deployment from the site
 ```
 CSMClient.exe delete "https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/sourceControls/web?api-version=2014-06-01"
 ```
