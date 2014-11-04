@@ -9,6 +9,6 @@ Welcome to the CSMClient wiki!
 - TODO: List/Update Config
 - TODO: List/Update AppSettings
 - [Update User Credentials](https://github.com/suwatch/CSMClient/wiki/Update-UserCredentials)
-- [Link SourceControl](https://github.com/suwatch/CSMClient/wiki/Link-SourceControl)
+- [Setup GitHub publishing to site](https://github.com/suwatch/CSMClient/wiki/Link-SourceControl)
 - TODO: Deploy ARM template
 - [Rbac Policy Samples](https://github.com/suwatch/CSMClient/wiki/Rbac-Policy-Samples)
