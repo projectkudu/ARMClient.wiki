@@ -31,7 +31,8 @@ Sample payload.json
 ```json
 {
   "properties": {
-    "RepoUrl": "https://github.com/<user>/<repository>"
+    "RepoUrl": "https://github.com/<user>/<repository>",
+    "Branch": "master" (Optional)
   }
 }
 ```
