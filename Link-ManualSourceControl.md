@@ -20,6 +20,11 @@ Sample payload.json
 CSMClient.exe get "https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/sourceControls/web?api-version=2014-06-01"
 ```
 
+- Manually force sync (deploy) the site from repository 
+```
+CSMClient.exe post "https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/sync?api-version=2014-06-01"
+```
+
 - Disconnect manual deployment from the site
 ```
 CSMClient.exe delete "https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/sourceControls/web?api-version=2014-06-01"
