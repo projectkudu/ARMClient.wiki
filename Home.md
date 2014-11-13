@@ -2,11 +2,10 @@ Welcome to the CSMClient wiki!
 
 - [Login and Acquire Tokens](https://github.com/suwatch/CSMClient/wiki/Login-and-Acquire-Tokens)
 - [Copy Token to Clipboard](https://github.com/suwatch/CSMClient/wiki/Copy-Token-to-Clipboard)
-- [List Tenants](https://github.com/suwatch/CSMClient/wiki/List-Tenants)
-- [List Subscriptions](https://github.com/suwatch/CSMClient/wiki/List-Subscriptions)
-- [List Resource Groups](https://github.com/suwatch/CSMClient/wiki/List-Resource-Groups)
-- [List Web Hosting Plan or Server Farm](https://github.com/suwatch/CSMClient/wiki/List-Web-Hosting-Plan)
-- TODO: List Resource Groups
+- [Tenant Apis](https://github.com/suwatch/CSMClient/wiki/List-Tenants)
+- [Subscription Apis](https://github.com/suwatch/CSMClient/wiki/List-Subscriptions)
+- [Resource Group Apis](https://github.com/suwatch/CSMClient/wiki/List-Resource-Groups)
+- [Web Hosting Plan and Server Farm Apis](https://github.com/suwatch/CSMClient/wiki/List-Web-Hosting-Plan)
 - TODO: List/Update Sites
 - TODO: List/Update Config
 - TODO: List/Update AppSettings
