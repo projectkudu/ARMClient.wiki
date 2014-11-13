@@ -5,7 +5,7 @@ Welcome to the CSMClient wiki!
 - [Tenant Apis](https://github.com/suwatch/CSMClient/wiki/Tenant-Apis)
 - [Subscription Apis](https://github.com/suwatch/CSMClient/wiki/Subscription-Apis)
 - [Resource Group Apis](https://github.com/suwatch/CSMClient/wiki/Resource-Group-Apis)
-- [Web Hosting Plan and Server Farm Apis](https://github.com/suwatch/CSMClient/wiki/List-Web-Hosting-Plan)
+- [Web Hosting Plan and Server Farm Apis](https://github.com/suwatch/CSMClient/wiki/Web-Hosting-Plan-Apis)
 - TODO: List/Update Sites
 - TODO: List/Update Config
 - TODO: List/Update AppSettings
