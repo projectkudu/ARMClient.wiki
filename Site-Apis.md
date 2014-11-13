@@ -13,7 +13,7 @@ CSMClient.exe get https://management.azure.com/subscriptions/{subscription}/reso
 CSMClient.exe get https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}?api-version=2014-06-01
 ```
 
-- Create Site 
+- Create or Update Site 
 ```
 CSMClient.exe put https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}?api-version=2014-06-01 -content:payload.json
 ```
@@ -25,11 +25,6 @@ Example payload.json below
     "name": "{site}"
   }
 }
-```
-
-- Update Site 
-```
-CSMClient.exe put https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}?api-version=2014-06-01 -content:payload.json
 ```
 
 - Delete Site 
