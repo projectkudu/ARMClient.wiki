@@ -1,10 +1,10 @@
 Welcome to the CSMClient wiki.  Below show CSM Client usages and samples.
 
-# Token Management
+### Token Management
 - [Login and Acquire Tokens](https://github.com/suwatch/CSMClient/wiki/Login-and-Acquire-Tokens)
 - [Copy Token to Clipboard](https://github.com/suwatch/CSMClient/wiki/Copy-Token-to-Clipboard)
 
-# Azure Resource Management
+### Azure Resource Management
 - [Tenant Apis](https://github.com/suwatch/CSMClient/wiki/Tenant-Apis)
 - [Subscription Apis](https://github.com/suwatch/CSMClient/wiki/Subscription-Apis)
 - [Resource Group Apis](https://github.com/suwatch/CSMClient/wiki/Resource-Group-Apis)
