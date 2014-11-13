@@ -2,7 +2,7 @@ Welcome to the CSMClient wiki!
 
 - [Login and Acquire Tokens](https://github.com/suwatch/CSMClient/wiki/Login-and-Acquire-Tokens)
 - [Copy Token to Clipboard](https://github.com/suwatch/CSMClient/wiki/Copy-Token-to-Clipboard)
-- [Tenant Apis](https://github.com/suwatch/CSMClient/wiki/List-Tenants)
+- [Tenant Apis](https://github.com/suwatch/CSMClient/wiki/Tenant-Apis)
 - [Subscription Apis](https://github.com/suwatch/CSMClient/wiki/List-Subscriptions)
 - [Resource Group Apis](https://github.com/suwatch/CSMClient/wiki/List-Resource-Groups)
 - [Web Hosting Plan and Server Farm Apis](https://github.com/suwatch/CSMClient/wiki/List-Web-Hosting-Plan)
