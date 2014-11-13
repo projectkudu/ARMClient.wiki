@@ -4,7 +4,7 @@ Welcome to the CSMClient wiki!
 - [Copy Token to Clipboard](https://github.com/suwatch/CSMClient/wiki/Copy-Token-to-Clipboard)
 - [Tenant Apis](https://github.com/suwatch/CSMClient/wiki/Tenant-Apis)
 - [Subscription Apis](https://github.com/suwatch/CSMClient/wiki/Subscription-Apis)
-- [Resource Group Apis](https://github.com/suwatch/CSMClient/wiki/List-Resource-Groups)
+- [Resource Group Apis](https://github.com/suwatch/CSMClient/wiki/Resource-Group-Apis)
 - [Web Hosting Plan and Server Farm Apis](https://github.com/suwatch/CSMClient/wiki/List-Web-Hosting-Plan)
 - TODO: List/Update Sites
 - TODO: List/Update Config
