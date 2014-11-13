@@ -10,12 +10,24 @@ CSMClient.exe get https://management.azure.com/subscriptions/{subscription}/reso
 
 - Get Web Hosting Plan
 ```
-CSMClient.exe get https://management.azure.com/subscriptions/{subscription}/providers/Microsoft.Web/serverFarms/{serverFarm}?api-version=2014-04-01
+CSMClient.exe get https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/{planName}?api-version=2014-04-01
 ```
 
-- Remove Web Hosting Plan
+- Update Web Hosting Plan
+```
+CSMClient.exe put https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/{planName}?api-version=2014-04-01 -content:payload.json
+```
+
+Example payload to set adminSiteName.
+```
+{
+  "properties": {
+    "adminSiteName": "{siteName}"
+  }
+}
+```
+
+- Delete Web Hosting Plan
 ```
 CSMClient.exe delete https://management.azure.com/subscriptions/{subscription}/providers/Microsoft.Web/serverFarms/{serverFarm}?api-version=2014-04-01
 ```
-
-
