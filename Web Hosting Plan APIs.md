@@ -1,4 +1,4 @@
-- List Web Hosting Plans for a subscription  (Web Hosting Plan is the same as Server Farms).
+- List Web Hosting Plans for a subscription  (Web Hosting Plan is synonym Server Farm).
 ```
 CSMClient.exe get https://management.azure.com/subscriptions/{subscription}/providers/Microsoft.Web/serverFarms?api-version=2014-06-01
 ```
