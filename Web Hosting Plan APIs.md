@@ -21,6 +21,7 @@ CSMClient.exe put https://management.azure.com/subscriptions/{subscription}/reso
 Example payload to set adminSiteName.
 ```
 {
+  "location": "{location}",
   "properties": {
     "adminSiteName": "{siteName}"
   }
