@@ -17,6 +17,15 @@ CSMClient.exe get https://management.azure.com/subscriptions/{subscription}/reso
 ```
 CSMClient.exe put https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}?api-version=2014-06-01 -content:payload.json
 ```
+Example payload.json below
+```
+{
+  "location": "{location}",
+  "properties": {
+    "name": "{site}"
+  }
+}
+```
 
 - Update Site 
 ```
