@@ -1,14 +1,14 @@
 - Login
 ```
-CSMClient.exe login
+ARMClient.exe login
 ```
 
-- List token cache (`%USERPROFILE%\.csm`)
+- List token cache (`%USERPROFILE%\.arm`)
 ```
-CSMClient.exe listcache
+ARMClient.exe listcache
 ```
 
 - Clear token cache
 ```
-CSMClient.exe clearcache
+ARMClient.exe clearcache
 ```

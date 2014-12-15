@@ -1,26 +1,26 @@
 - Listing all authorization resource types
 ```
-CSMClient.exe get https://management.azure.com/subscriptions/{sub}/providers/Microsoft.Authorization?api-version=2014-04-01
+ARMClient.exe get https://management.azure.com/subscriptions/{sub}/providers/Microsoft.Authorization?api-version=2014-04-01
 ```
 
 - Listing all role definitions (Contributor, Reader, Owner, ...)
 ```
-CSMClient.exe get https://management.azure.com/subscriptions/{sub}/providers/Microsoft.Authorization/roleDefinitions?api-version=2014-07-01-preview
+ARMClient.exe get https://management.azure.com/subscriptions/{sub}/providers/Microsoft.Authorization/roleDefinitions?api-version=2014-07-01-preview
 ```
 
 - Listing all role assignments.  This is where each users (principalId) is assigned to role definition id for specific resource scope.
 ```
-CSMClient.exe get https://management.azure.com/subscriptions/{sub}/providers/Microsoft.Authorization/roleAssignments?api-version=2014-07-01-preview
+ARMClient.exe get https://management.azure.com/subscriptions/{sub}/providers/Microsoft.Authorization/roleAssignments?api-version=2014-07-01-preview
 ```
 
 - Listing specific role assignment.
 ```
-CSMClient.exe get https://management.azure.com/subscriptions/{sub}/providers/Microsoft.Authorization/roleAssignments/{name}?api-version=2014-07-01-preview
+ARMClient.exe get https://management.azure.com/subscriptions/{sub}/providers/Microsoft.Authorization/roleAssignments/{name}?api-version=2014-07-01-preview
 ```
 
 - Add new role assignment.
 ```
-CSMClient.exe put https://management.azure.com/subscriptions/{sub}/providers/Microsoft.Authorization/roleAssignments/{name}?api-version=2014-07-01-preview -content:roleAssignment.json
+ARMClient.exe put https://management.azure.com/subscriptions/{sub}/providers/Microsoft.Authorization/roleAssignments/{name}?api-version=2014-07-01-preview -content:roleAssignment.json
 ```
 roleAssignment.json sample:
 ```json
@@ -38,5 +38,5 @@ roleAssignment.json sample:
 
 - Remove role assignment.
 ```
-CSMClient.exe delete https://management.azure.com/subscriptions/{sub}/providers/Microsoft.Authorization/roleAssignments/{name}?api-version=2014-07-01-preview
+ARMClient.exe delete https://management.azure.com/subscriptions/{sub}/providers/Microsoft.Authorization/roleAssignments/{name}?api-version=2014-07-01-preview
 ```
