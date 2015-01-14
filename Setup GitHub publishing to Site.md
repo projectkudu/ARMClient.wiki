@@ -4,7 +4,7 @@ This illustrates how to call ARM directly to setup continuous publishing from Gi
 
 - Store it with Azure
 ```
-ARMClient.exe put https://management.azure.com/providers/Microsoft.Web/sourceControls/GitHub?api-version=2014-06-01 -data payload.json -verbose
+ARMClient.exe put https://management.azure.com/providers/Microsoft.Web/sourceControls/GitHub?api-version=2014-06-01 -data @payload.json
 ```
 Sample payload.json
 ```json
@@ -25,7 +25,7 @@ ARMClient.exe get https://management.azure.com/providers/Microsoft.Web/sourceCon
 
 - Setup continuous GitHub deployment to the site
 ```
-ARMClient.exe put "https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/sourceControls/web?api-version=2014-06-01" -data payload.json
+ARMClient.exe put "https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/sourceControls/web?api-version=2014-06-01" -data @payload.json
 ```
 Sample payload.json
 ```json
