@@ -19,7 +19,7 @@ ARMClient.exe put https://management.azure.com/subscriptions/{subscription}/reso
 ```
 
 Example payload.json to create Web Hosting Plan.
-```
+```json
 {
   "location": "{location}",
   "properties": {
