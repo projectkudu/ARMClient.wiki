@@ -10,7 +10,7 @@ ARMClient.exe get https://management.azure.com/subscriptions/{subscription}/reso
 
 - Create Resource Groups
 ```
-TODO
+ARMClient.exe put https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}?api-version=2014-04-01 "{location:'{location}'}"
 ```
 
 - Delete Resource Group
