@@ -18,7 +18,7 @@ ARMClient.exe get https://management.azure.com/subscriptions/{subscription}/reso
 ARMClient.exe put https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}?api-version=2014-06-01 @payload.json
 ```
 Example payload.json below
-```
+```json
 {
   "location": "{location}",
   "properties": {
