@@ -16,5 +16,5 @@ Welcome to the ARMClient wiki.  Simply run `ARMClient.exe` to display usages.
 - [Update User Credentials](https://github.com/projectKudu/ARMClient/wiki/Update-UserCredentials)
 - [Setup GitHub publishing to site](https://github.com/projectKudu/ARMClient/wiki/Setup-GitHub-publishing-to-Site)
 - [Setup External/Manual publishing to site](https://github.com/projectKudu/ARMClient/wiki/Link-ManualSourceControl)
-- TODO: Deploy ARM template
+- [Deploy ARM template](https://github.com/projectKudu/ARMClient/wiki/Deploy-ARM-template)
 - [Rbac Policy Apis](https://github.com/projectKudu/ARMClient/wiki/Rbac-Policy-Apis)
