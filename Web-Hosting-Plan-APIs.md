@@ -13,12 +13,30 @@ ARMClient.exe get https://management.azure.com/subscriptions/{subscription}/reso
 ARMClient.exe get https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/{planName}?api-version=2014-06-01
 ```
 
-- Update Web Hosting Plan
+- Create Web Hosting Plan
 ```
-ARMClient.exe put https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/{planName}?api-version=2014-06-01 -content:payload.json
+ARMClient.exe put https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/{planName}?api-version=2014-06-01 @payload.json
 ```
 
-Example payload to set adminSiteName.
+Example payload.json to create Web Hosting Plan.   Note: all properties are optional.
+```
+{
+  "location": "{location}",
+  "properties": {
+    "sku": "(Free|Shared|Basic|Standard)",
+    "numberOfWorkers": "(int32)",
+    "workerSize": "(Small|Medium|Large)",
+    "adminSiteName": "(string)"
+  }
+}
+```
+
+- Update Web Hosting Plan
+```
+ARMClient.exe put https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/{planName}?api-version=2014-06-01 @payload.json
+```
+
+Example payload.json file to set adminSiteName.
 ```
 {
   "location": "{location}",
