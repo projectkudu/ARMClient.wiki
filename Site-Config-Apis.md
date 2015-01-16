@@ -5,7 +5,7 @@ ARMClient.exe get https://management.azure.com/{subscription}/resourceGroups/{re
 
 - Update Site Config  
 ```
-ARMClient.exe put https://management.azure.com/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/config/web?api-version=2014-06-01 -content payload.json
+ARMClient.exe put https://management.azure.com/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/config/web?api-version=2014-06-01 @payload.json
 ```
 Example payload.json below
 ```json
