@@ -18,15 +18,15 @@ ARMClient.exe get https://management.azure.com/subscriptions/{subscription}/reso
 ARMClient.exe put https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/{planName}?api-version=2014-06-01 @payload.json
 ```
 
-Example payload.json to create Web Hosting Plan.   Note: all properties are optional.
+Example payload.json to create Web Hosting Plan.
 ```
 {
   "location": "{location}",
   "properties": {
-    "sku": "(Free|Shared|Basic|Standard)",
-    "numberOfWorkers": "(int32)",
-    "workerSize": "(Small|Medium|Large)",
-    "adminSiteName": "(string)"
+    "sku": "(Free|Shared|Basic|Standard)", (Optional)
+    "numberOfWorkers": "(int32)", (Optional)
+    "workerSize": "(Small|Medium|Large)", (Optional)
+    "adminSiteName": "(string)" (Optional)
   }
 }
 ```
