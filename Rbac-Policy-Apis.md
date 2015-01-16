@@ -20,7 +20,7 @@ ARMClient.exe get https://management.azure.com/subscriptions/{sub}/providers/Mic
 
 - Add new role assignment.
 ```
-ARMClient.exe put https://management.azure.com/subscriptions/{sub}/resourceGroups/{rg}/providers/Microsoft.Web/sites/{site}/providers/Microsoft.Authorization/roleAssignments/{name}?api-version=2014-07-01-preview -content:roleAssignment.json
+ARMClient.exe put https://management.azure.com/subscriptions/{sub}/resourceGroups/{rg}/providers/Microsoft.Web/sites/{site}/providers/Microsoft.Authorization/roleAssignments/{name}?api-version=2014-07-01-preview @roleAssignment.json
 ```
 roleAssignment.json sample:
 ```json
