@@ -37,7 +37,7 @@ ARMClient.exe put https://management.azure.com/subscriptions/{subscription}/reso
 ```
 
 Example payload.json file to set adminSiteName.
-```
+```json
 {
   "location": "{location}",
   "properties": {
