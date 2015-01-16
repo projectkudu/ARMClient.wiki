@@ -1,4 +1,4 @@
-Welcome to the ARMClient wiki.  Below show ARM Client usages and samples.
+Welcome to the ARMClient wiki.  Simply run `ARMClient.exe` to display usages.
 
 ### Token Management
 - [Login and Acquire Tokens](https://github.com/projectKudu/ARMClient/wiki/Login-and-Acquire-Tokens)
