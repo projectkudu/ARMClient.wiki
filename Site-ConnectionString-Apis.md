@@ -1,13 +1,13 @@
 - Get ConnectionStrings
 ```
-ARMClient.exe post https://management.azure.com/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/config/connectionStrings/list?api-version=2014-06-01
+ARMClient.exe post /{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/config/connectionStrings/list?api-version=2014-11-01
 ```
 
 Note: it is a `POST` since the result contains sensitive site info (only Owner and Contributor allowed).
 
 - Update ConnectionStrings
 ```
-ARMClient.exe put https://management.azure.com/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/config/connectionStrings?api-version=2014-06-01 @payload.json
+ARMClient.exe put /{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/config/connectionStrings?api-version=2014-11-01 @payload.json
 ```
 Example payload.json below to add `DUMMY` ConnectionStrings.
 ```json
