@@ -4,7 +4,7 @@ This illustrates how to call ARM directly to setup continuous publishing from Gi
 
 - Store it with Azure
 ```
-ARMClient.exe put https://management.azure.com/providers/Microsoft.Web/sourceControls/GitHub?api-version=2014-06-01 @payload.json
+ARMClient.exe put /providers/Microsoft.Web/sourceControls/GitHub?api-version=2014-11-01 @payload.json
 ```
 Sample payload.json
 ```json
@@ -18,14 +18,14 @@ Sample payload.json
 
 - See the list of stored access token
 ```
-ARMClient.exe get https://management.azure.com/providers/Microsoft.Web/sourceControls?api-version=2014-06-01
+ARMClient.exe get /providers/Microsoft.Web/sourceControls?api-version=2014-11-01
 
-ARMClient.exe get https://management.azure.com/providers/Microsoft.Web/sourceControls/GitHub?api-version=2014-06-01
+ARMClient.exe get /providers/Microsoft.Web/sourceControls/GitHub?api-version=2014-11-01
 ```
 
 - Setup continuous GitHub deployment to the site
 ```
-ARMClient.exe put "https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/sourceControls/web?api-version=2014-06-01" @payload.json
+ARMClient.exe put /subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/sourceControls/web?api-version=2014-11-01 @payload.json
 ```
 Sample payload.json
 ```json
@@ -39,5 +39,5 @@ Sample payload.json
 
 - Disconnect GitHub deployment from the site
 ```
-ARMClient.exe delete "https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/sourceControls/web?api-version=2014-06-01"
+ARMClient.exe delete /subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/sourceControls/web?api-version=2014-11-01
 ```
