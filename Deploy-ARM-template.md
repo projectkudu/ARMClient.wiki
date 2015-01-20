@@ -1,6 +1,6 @@
 - Deploy ARM template (more complete API documentation can be found [here](http://msdn.microsoft.com/en-us/library/azure/dn790549.aspx))
 ```
-ARMClient.exe put https://management.azure.com/subscriptions/{subscription}/resourceGroups/{resourceGroup}/deployments/{name}?api-version=2014-04-01 @template.json
+ARMClient.exe put /subscriptions/{subscription}/resourceGroups/{resourceGroup}/deployments/{name}?api-version=2014-04-01 @template.json
 ```
 
 Sample template.json to create empty site below.
