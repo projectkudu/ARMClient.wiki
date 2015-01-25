@@ -26,8 +26,8 @@ roleAssignment.json sample:
 ```json
 {
   "properties": {
-    "roleDefinitionId": "/subscriptions/05fe7df8-d95b-426e-becc-f10e6be4430d/providers/Microsoft.Authorization/roleDefinitions/b24988ac-6180-42a0-ab88-20f7382dd24c",
-    "principalId": "150fd6d5-4560-41b7-abe1-f4d5f5504f9f",
+    "roleDefinitionId": "/subscriptions/{sub}/providers/Microsoft.Authorization/roleDefinitions/{id}",
+    "principalId": "{oid}"
   }
 }
 ```
