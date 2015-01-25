@@ -20,5 +20,5 @@ Welcome to the ARMClient wiki.  Simply run `ARMClient.exe` to display usages.
 - [Rbac Policy Apis](https://github.com/projectKudu/ARMClient/wiki/Rbac-Policy-Apis)
 
 ### AAD Graph Apis
-- [Tenant Apis](https://github.com/projectKudu/ARMClient/wiki/AADTenant-Apis)
-- [User Apis](https://github.com/projectKudu/ARMClient/wiki/AADUser-Apis)
+- [Tenant Apis](https://github.com/projectKudu/ARMClient/wiki/AAD-Tenant-Apis)
+- [User Apis](https://github.com/projectKudu/ARMClient/wiki/AAD-User-Apis)
