@@ -18,3 +18,7 @@ Welcome to the ARMClient wiki.  Simply run `ARMClient.exe` to display usages.
 - [Setup External/Manual publishing to site](https://github.com/projectKudu/ARMClient/wiki/Link-ManualSourceControl)
 - [Deploy ARM template](https://github.com/projectKudu/ARMClient/wiki/Deploy-ARM-template)
 - [Rbac Policy Apis](https://github.com/projectKudu/ARMClient/wiki/Rbac-Policy-Apis)
+
+### AAD Graph Apis
+- [Tenant Apis](https://github.com/projectKudu/ARMClient/wiki/AADTenant-Apis)
+- [User Apis](https://github.com/projectKudu/ARMClient/wiki/AADUser-Apis)
