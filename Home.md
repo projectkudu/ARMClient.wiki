@@ -22,3 +22,4 @@ Welcome to the ARMClient wiki.  Simply run `ARMClient.exe` to display usages.
 ### AAD Graph Apis
 - [Tenant Apis](https://github.com/projectKudu/ARMClient/wiki/AAD-Tenant-Apis)
 - [User Apis](https://github.com/projectKudu/ARMClient/wiki/AAD-User-Apis)
+- [Graph Api Reference](https://msdn.microsoft.com/en-us/library/azure/hh974476.aspx)
