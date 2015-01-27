@@ -1,11 +1,11 @@
 - List Users
 ```
-ARMClient.exe get /{tenant}/users?api-version=1.5
+ARMClient.exe get /{tenant}/users?api-version=1.42-previewInternal
 ```
 
 - Get User
 ```
-ARMClient.exe get /{tenant}/users/{oid}?api-version=1.5
+ARMClient.exe get /{tenant}/users/{oid}?api-version=1.42-previewInternal
 ```
 
 - Invite User as Tenant guest  
