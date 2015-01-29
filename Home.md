@@ -24,3 +24,7 @@ Welcome to the ARMClient wiki.  Simply run `ARMClient.exe` to display usages.
 - [User Apis](https://github.com/projectKudu/ARMClient/wiki/AAD-User-Apis)
 - [Invite User Apis](https://github.com/projectKudu/ARMClient/wiki/AAD-Invite-User-Apis)
 - [Graph Api Reference](https://msdn.microsoft.com/en-us/library/azure/hh974476.aspx)
+
+### RDFE Apis (Legacy)
+- [Site Apis](https://github.com/projectKudu/ARMClient/wiki/RDFE-Site-Apis)
+
