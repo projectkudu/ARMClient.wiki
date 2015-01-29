@@ -1,10 +1,11 @@
 Welcome to the ARMClient wiki.  Simply run `ARMClient.exe` to display usages.
-
 ### Token Management
 - [Login and Acquire Tokens](https://github.com/projectKudu/ARMClient/wiki/Login-and-Acquire-Tokens)
 - [Copy Token to Clipboard](https://github.com/projectKudu/ARMClient/wiki/Copy-Token-to-Clipboard)
 
-### Azure Resource Management
+
+Once token is acquired, it can be used to talk to any REST api that support bearer token (below).
+### Azure Resource Management (ARM - formally known as CSM)
 - [Tenant Apis](https://github.com/projectKudu/ARMClient/wiki/Tenant-Apis)
 - [Subscription Apis](https://github.com/projectKudu/ARMClient/wiki/Subscription-Apis)
 - [Resource Group Apis](https://github.com/projectKudu/ARMClient/wiki/Resource-Group-Apis)
@@ -24,6 +25,9 @@ Welcome to the ARMClient wiki.  Simply run `ARMClient.exe` to display usages.
 - [User Apis](https://github.com/projectKudu/ARMClient/wiki/AAD-User-Apis)
 - [Invite User Apis](https://github.com/projectKudu/ARMClient/wiki/AAD-Invite-User-Apis)
 - [Graph Api Reference](https://msdn.microsoft.com/en-us/library/azure/hh974476.aspx)
+
+### Kudu (SCM) Apis
+- [Kudu Apis](https://github.com/projectKudu/ARMClient/wiki/Kudu-Apis)
 
 ### RDFE Apis (Legacy)
 - [Webspace Apis](https://github.com/projectKudu/ARMClient/wiki/RDFE-Webspace-Apis)
