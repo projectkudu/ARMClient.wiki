@@ -4,7 +4,7 @@ Welcome to the ARMClient wiki.  Simply run `ARMClient.exe` to display usages.
 - [Copy Token to Clipboard](https://github.com/projectKudu/ARMClient/wiki/Copy-Token-to-Clipboard)
 
 
-Once token is acquired, it can be used to talk to any REST api that support bearer token (below).
+Once token is acquired, it can be used to talk to any REST endpoints that support bearer token authentication (below).
 ### Azure Resource Management (ARM - formally known as CSM)
 - [Tenant Apis](https://github.com/projectKudu/ARMClient/wiki/Tenant-Apis)
 - [Subscription Apis](https://github.com/projectKudu/ARMClient/wiki/Subscription-Apis)
