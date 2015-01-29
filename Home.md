@@ -26,5 +26,6 @@ Welcome to the ARMClient wiki.  Simply run `ARMClient.exe` to display usages.
 - [Graph Api Reference](https://msdn.microsoft.com/en-us/library/azure/hh974476.aspx)
 
 ### RDFE Apis (Legacy)
+- [Webspace Apis](https://github.com/projectKudu/ARMClient/wiki/RDFE-Webspace-Apis)
 - [Site Apis](https://github.com/projectKudu/ARMClient/wiki/RDFE-Site-Apis)
 
