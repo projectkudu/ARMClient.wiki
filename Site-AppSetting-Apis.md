@@ -12,7 +12,6 @@ ARMClient.exe put /{subscription}/resourceGroups/{resourceGroup}/providers/Micro
 Example payload.json below to add `DUMMY` appSettings.
 ```json
 {
-  "location": "West US",
   "properties": {
     "WEBSITE_NODE_DEFAULT_VERSION": "0.10.32",
     "DUMMY": "1"
