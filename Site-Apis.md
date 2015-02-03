@@ -27,7 +27,18 @@ Example payload.json below
 }
 ```
 
-Note: {serverFarm} could be just server farm name (eg. `Default1`) if it is in the same resource group as the site or it could be fully qualified (eg. `/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/{serverFarm}`) in case of different resource group.
+Note: `{serverFarm}` is a just server farm name (eg. `Default1`) if it is in the same resource group as the site. 
+
+```json
+{
+  "location": "{location}",
+  "properties": {
+    "serverFarmId": "{serverFarmRef}"
+  }
+}
+```
+
+Note: for different resource group, do pass `serverFarmId` instead (eg. `/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/{serverFarm}`).
 
 - Delete Site 
 ```
