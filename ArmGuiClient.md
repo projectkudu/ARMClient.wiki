@@ -2,20 +2,24 @@
 ![ArmGuiClient.exe](https://github.com/shrimpy/screenshots/blob/master/ArmGuiClient.png)
 
 - Customization
+
 ArmGuiClient will auto load config.json when there is new changes
 ```
 Ctrl + P to open config.json
 ```
+
 
 Display rich/less request/response information. When "Verbose" set to "true", will display request, response together with headers. When "Verbose" set to false, will only display response data.
 ```
 "Verbose": "true"
 ```
 
+
 Update "Editor" to point to your editor
 ```json
 "Editor": "%windir%\\system32\\notepad.exe"
 ```
+
 
 Set default values for placeholders. ArmGuiClient will populate value that specify in "DefaultValues" into params and payload.
 ```json
@@ -26,6 +30,7 @@ Set default values for placeholders. ArmGuiClient will populate value that speci
         "siteExtensionName":"filecounter"
     }
 ```
+
 
 Add more [ARM requests](https://github.com/projectkudu/ARMClient/wiki#azure-resource-management-arm---formally-known-as-csm) into Actions array. 
 
