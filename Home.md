@@ -21,6 +21,9 @@ Once token is acquired, it can be used to access any REST endpoints that support
 - [Deploy ARM template](https://github.com/projectKudu/ARMClient/wiki/Deploy-ARM-template)
 - [Rbac Policy Apis](https://github.com/projectKudu/ARMClient/wiki/Rbac-Policy-Apis)
 
+### ArmGuiClient
+- [ArmGuiClient help page](https://github.com/projectkudu/ARMClient/wiki/ArmGuiClient)
+
 ### AAD Graph Apis
 - [Tenant Apis](https://github.com/projectKudu/ARMClient/wiki/AAD-Tenant-Apis)
 - [User Apis](https://github.com/projectKudu/ARMClient/wiki/AAD-User-Apis)
