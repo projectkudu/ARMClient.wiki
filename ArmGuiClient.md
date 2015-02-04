@@ -5,6 +5,7 @@
 ```
 Ctrl + P to open config.json
 ```
+ArmGuiClient will auto load config.json when there is new changes
 
 Display rich/less request/response information. When "Verbose" set to "true", will display request, response together with headers. When "Verbose" set to false, will only display response data.
 ```
