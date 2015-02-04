@@ -1,11 +1,20 @@
-- Launch ArmGuiClient.exe
+### Launch ArmGuiClient.exe
 ![ArmGuiClient.exe](https://github.com/shrimpy/screenshots/blob/master/ArmGuiClient.png)
 
-- Customization
+### Customization
 
-ArmGuiClient will auto load config.json when there is new changes
+Content display in ArmGuiClient is driven by config.json file. That includes 
+* Endpoint Environment 
+* Api Version dropdown
+* Logging setting
+* Editor path
+* Turn on/off auto prompt to edit payload when there is PUT/PATCH/POST action
+* Default values for placeholder in URL parameters and request payload
+* Define requests
+
 ```
 Ctrl + P to open config.json
+(ArmGuiClient will auto reload config.json when there is new changes)
 ```
 
 
