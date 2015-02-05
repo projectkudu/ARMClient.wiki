@@ -31,8 +31,14 @@ roleAssignment.json sample:
   }
 }
 ```
+Note: there is a role assignment cache per token.  If one continues to use the same token, the role assignment  may not be effective yet.   Best way to test is to get the new token (`ARMClient.exe login`).
 
 - Remove role assignment.
 ```
 ARMClient.exe delete /subscriptions/{sub}/providers/Microsoft.Authorization/roleAssignments/{name}?api-version=2014-07-01-preview
+```
+
+- List current user permissions on specific resource
+```
+ARMClient.exe get /subscriptions/{sub}/resourceGroups/{rg}/providers/Microsoft.Web/serverFarms/{name}/providers/microsoft.authorization/permissions?api-version=2014-07-01-preview
 ```
