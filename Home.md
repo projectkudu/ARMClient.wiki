@@ -3,37 +3,37 @@ Welcome to the ARMClient wiki.  Simply run `ARMClient.exe` to display usages.
 - [Login and Acquire Tokens](https://github.com/projectKudu/ARMClient/wiki/Login-and-Acquire-Tokens)
 - [Copy Token to Clipboard](https://github.com/projectKudu/ARMClient/wiki/Copy-Token-to-Clipboard)
 
-
+### Resource Access
 Once token is acquired, it can be used to access any REST endpoints that support bearer token authentication (below).
-### Azure Resource Management (ARM - formally known as CSM)
-- [Tenant Apis](https://github.com/projectKudu/ARMClient/wiki/Tenant-Apis)
-- [Subscription Apis](https://github.com/projectKudu/ARMClient/wiki/Subscription-Apis)
-- [Resource Group Apis](https://github.com/projectKudu/ARMClient/wiki/Resource-Group-Apis)
-- [Web Hosting Plan Apis](https://github.com/projectKudu/ARMClient/wiki/Web-Hosting-Plan-Apis)
-- [Site Apis](https://github.com/projectKudu/ARMClient/wiki/Site-Apis)
-- [Site Config Apis](https://github.com/projectKudu/ARMClient/wiki/Site-Config-Apis)
-- [Site AppSetting Apis](https://github.com/projectKudu/ARMClient/wiki/Site-AppSetting-Apis)
-- [Site ConnectionString Apis](https://github.com/projectKudu/ARMClient/wiki/Site-ConnectionString-Apis)
-- [Site Extensions](https://github.com/projectkudu/ARMClient/wiki/Site-Extensions)
-- [Update User Credentials](https://github.com/projectKudu/ARMClient/wiki/Update-UserCredentials)
-- [Setup GitHub publishing to site](https://github.com/projectKudu/ARMClient/wiki/Setup-GitHub-publishing-to-Site)
-- [Setup External/Manual publishing to site](https://github.com/projectKudu/ARMClient/wiki/Link-ManualSourceControl)
-- [Deploy ARM template](https://github.com/projectKudu/ARMClient/wiki/Deploy-ARM-template)
-- [Rbac Policy Apis](https://github.com/projectKudu/ARMClient/wiki/Rbac-Policy-Apis)
+  - Azure Resource Management (ARM - formally known as CSM)
+    - [Tenant Apis](https://github.com/projectKudu/ARMClient/wiki/Tenant-Apis)
+    - [Subscription Apis](https://github.com/projectKudu/ARMClient/wiki/Subscription-Apis)
+    - [Resource Group Apis](https://github.com/projectKudu/ARMClient/wiki/Resource-Group-Apis)
+    - [Web Hosting Plan Apis](https://github.com/projectKudu/ARMClient/wiki/Web-Hosting-Plan-Apis)
+    - [Site Apis](https://github.com/projectKudu/ARMClient/wiki/Site-Apis)
+    - [Site Config Apis](https://github.com/projectKudu/ARMClient/wiki/Site-Config-Apis)
+    - [Site AppSetting Apis](https://github.com/projectKudu/ARMClient/wiki/Site-AppSetting-Apis)
+    - [Site ConnectionString Apis](https://github.com/projectKudu/ARMClient/wiki/Site-ConnectionString-Apis)
+    - [Site Extensions](https://github.com/projectkudu/ARMClient/wiki/Site-Extensions)
+    - [Update User Credentials](https://github.com/projectKudu/ARMClient/wiki/Update-UserCredentials)
+    - [Setup GitHub publishing to site](https://github.com/projectKudu/ARMClient/wiki/Setup-GitHub-publishing-to-Site)
+    - [Setup External/Manual publishing to site](https://github.com/projectKudu/ARMClient/wiki/Link-ManualSourceControl)
+    - [Deploy ARM template](https://github.com/projectKudu/ARMClient/wiki/Deploy-ARM-template)
+    - [Rbac Policy Apis](https://github.com/projectKudu/ARMClient/wiki/Rbac-Policy-Apis)
+
+  - AAD Graph Apis
+    - [Tenant Apis](https://github.com/projectKudu/ARMClient/wiki/AAD-Tenant-Apis)
+    - [User Apis](https://github.com/projectKudu/ARMClient/wiki/AAD-User-Apis)
+    - [Invite User Apis](https://github.com/projectKudu/ARMClient/wiki/AAD-Invite-User-Apis)
+    - [Graph Api Reference](https://msdn.microsoft.com/en-us/library/azure/hh974476.aspx)
+
+  - Kudu (SCM) Apis
+    - [Kudu Apis](https://github.com/projectKudu/ARMClient/wiki/Kudu-Apis)
+
+  - RDFE Apis (Legacy)
+    - [Webspace Apis](https://github.com/projectKudu/ARMClient/wiki/RDFE-Webspace-Apis)
+    - [Site Apis](https://github.com/projectKudu/ARMClient/wiki/RDFE-Site-Apis)
 
 ### ArmGuiClient
 - [ArmGuiClient help page](https://github.com/projectkudu/ARMClient/wiki/ArmGuiClient)
-
-### AAD Graph Apis
-- [Tenant Apis](https://github.com/projectKudu/ARMClient/wiki/AAD-Tenant-Apis)
-- [User Apis](https://github.com/projectKudu/ARMClient/wiki/AAD-User-Apis)
-- [Invite User Apis](https://github.com/projectKudu/ARMClient/wiki/AAD-Invite-User-Apis)
-- [Graph Api Reference](https://msdn.microsoft.com/en-us/library/azure/hh974476.aspx)
-
-### Kudu (SCM) Apis
-- [Kudu Apis](https://github.com/projectKudu/ARMClient/wiki/Kudu-Apis)
-
-### RDFE Apis (Legacy)
-- [Webspace Apis](https://github.com/projectKudu/ARMClient/wiki/RDFE-Webspace-Apis)
-- [Site Apis](https://github.com/projectKudu/ARMClient/wiki/RDFE-Site-Apis)
 
