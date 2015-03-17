@@ -14,6 +14,11 @@ This is the xml that Visual Studio consumes as a publishing profile for web appl
 ARMClient.exe post /{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/restart?api-version=2014-11-01
 ```
 
+This does a soft restart with waiting till restart is done.
+```
+ARMClient.exe post /{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/restart?api-version=2014-11-01&softRestart=true&synchronous=true
+```
+
 - Stop
 ```
 ARMClient.exe post /{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/stop?api-version=2014-11-01
