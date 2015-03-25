@@ -22,6 +22,7 @@ Once token is acquired, it can be used to access any REST endpoints that support
     - [Setup External/Manual publishing to site](https://github.com/projectKudu/ARMClient/wiki/Link-ManualSourceControl)
     - [Deploy ARM template](https://github.com/projectKudu/ARMClient/wiki/Deploy-ARM-template)
     - [Rbac Policy Apis](https://github.com/projectKudu/ARMClient/wiki/Rbac-Policy-Apis)
+    - [Quota Apis](https://github.com/projectKudu/ARMClient/wiki/ARM-Quota-Apis)
 
   - AAD Graph Apis
     - [Tenant Apis](https://github.com/projectKudu/ARMClient/wiki/AAD-Tenant-Apis)
@@ -35,6 +36,8 @@ Once token is acquired, it can be used to access any REST endpoints that support
   - RDFE Apis (Legacy)
     - [Webspace Apis](https://github.com/projectKudu/ARMClient/wiki/RDFE-Webspace-Apis)
     - [Site Apis](https://github.com/projectKudu/ARMClient/wiki/RDFE-Site-Apis)
+    - [Quota Apis](https://github.com/projectKudu/ARMClient/wiki/RDFE-Quota-Apis)
+    - [Metric Apis](https://github.com/projectKudu/ARMClient/wiki/RDFE-Metric-Apis)
 
 ### ArmGuiClient
 - [ArmGuiClient help page](https://github.com/projectkudu/ARMClient/wiki/ArmGuiClient)
