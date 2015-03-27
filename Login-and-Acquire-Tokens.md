@@ -1,6 +1,6 @@
 - Login interactively
 ```
-ARMClient.exe login
+ARMClient.exe login [PROD|CURRENT|DOGFOOD]
 ```
 
 - Login with service principal.  See this [blog](http://blog.davidebbo.com/2014/12/azure-service-principal.html) on how to setup service principal.
