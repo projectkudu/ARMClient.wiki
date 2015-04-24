@@ -23,7 +23,7 @@ Example payload.json below
   "location": "{location}",
   "properties": {
     "serverFarm": "{serverFarm}",
-    "hostingEnvironment": "{hostingEnvironment}" OPTIONAL
+    "hostingEnvironment": "{hostingEnvironment}" (OPTIONAL)
   }
 }
 ```
