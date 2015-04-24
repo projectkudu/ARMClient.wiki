@@ -15,20 +15,23 @@ ARMClient.exe get /subscriptions/{subscription}/resourceGroups/{resourceGroup}/p
 
 - Create or Update Site 
 ```
-ARMClient.exe put /subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}?api-version=2014-11-01 @payload.json
+ARMClient.exe put /subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}?api-version=2015-02-01 @payload.json
 ```
 Example payload.json below
 ```json
 {
   "location": "{location}",
   "properties": {
-    "serverFarm": "{serverFarm}"
+    "serverFarm": "{serverFarm}",
+    "hostingEnvironment": "{hostingEnvironment}" OPTIONAL
   }
 }
 ```
 
-Note: `{serverFarm}` is a just server farm name (eg. `Default1`) if it is in the same resource group as the site. 
-
+Note: 
+- `{serverFarm}` is a just server farm name (eg. `Default1`) if it is in the same resource group as the site. 
+- `{hostingEnvironment}` if omitted, will create site on the cloud env.   Otherwise, it will create site in that hosting environment stamp.
+ 
 ```json
 {
   "location": "{location}",
