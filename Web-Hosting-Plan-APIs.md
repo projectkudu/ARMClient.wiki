@@ -17,7 +17,6 @@ ARMClient.exe get /subscriptions/{subscription}/resourceGroups/{resourceGroup}/p
 ```
 ARMClient.exe put /subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/{planName}?api-version=2014-11-01 @payload.json
 ```
-
 Example payload.json to create Web Hosting Plan.
 ```json
 {
@@ -26,12 +25,12 @@ Example payload.json to create Web Hosting Plan.
     "sku": "(Free|Shared|Basic|Standard)", (Optional)
     "numberOfWorkers": "(int32)", (Optional)
     "workerSize": "(Small|Medium|Large)", (Optional)
-    "hostingEnvironment": "(hostingEnvironment)", (Optional)
+    "hostingEnvironment": "(string)", (Optional)
     "adminSiteName": "(string)" (Optional)
   }
 }
 ```
-
+Note: `{hostingEnvironment}` if omitted, will create serverFarm on the cloud env.   Otherwise, it will create serverFarm in that hosting environment stamp.
 - Update Web Hosting Plan
 ```
 ARMClient.exe put /subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/{planName}?api-version=2014-11-01 @payload.json
