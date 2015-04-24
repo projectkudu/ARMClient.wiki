@@ -26,6 +26,7 @@ Example payload.json to create Web Hosting Plan.
     "sku": "(Free|Shared|Basic|Standard)", (Optional)
     "numberOfWorkers": "(int32)", (Optional)
     "workerSize": "(Small|Medium|Large)", (Optional)
+    "hostingEnvironment": "(hostingEnvironment)", (Optional)
     "adminSiteName": "(string)" (Optional)
   }
 }
