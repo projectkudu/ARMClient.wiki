@@ -1,3 +1,8 @@
+- Get site publishing credentials
+```
+ARMClient.exe post /{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/config/publishingcredentials/list?api-version=2014-11-01
+```
+
 - Renew publishing password
 ```
 ARMClient.exe post /{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/newPassword?api-version=2014-11-01
