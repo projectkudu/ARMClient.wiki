@@ -43,6 +43,29 @@ Note:
 
 Note: for different resource group, do pass `serverFarmId` instead (eg. `/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/{serverFarm}`).
 
+Payload below shows create site with site configuration such as appSettings.
+
+```json
+{
+  "location": "{location}",
+  "properties": {
+    "serverFarm": "{serverFarm}",
+    "siteConfig": { 
+        "appSettings" : [
+        {
+          "name": "MY_SETTING_KEY1",
+          "value": "MY_SETTING_VALUE1"
+        },
+        {
+          "name": "MY_SETTING_KEY2",
+          "value": "MY_SETTING_VALUE2"
+        }
+      ]
+    }
+  }
+}
+```
+
 - Delete Site 
 ```
 ARMClient.exe delete /subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}?api-version=2014-11-01
