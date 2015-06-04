@@ -46,6 +46,16 @@ Example payload.json file to set adminSiteName.
 }
 ```
 
+- List sites Web Hosting Plan
+```
+ARMClient.exe get "/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/{planName}/sites?api-version=2014-11-01&runningSitesOnly=True"
+```
+
+- Restart sites in the Web Hosting Plan
+```
+ARMClient.exe post "/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/{planName}/restartSites?api-version=2014-11-01&softRestart=True"
+```
+
 - Delete Web Hosting Plan
 ```
 ARMClient.exe delete /subscriptions/{subscription}/providers/Microsoft.Web/serverFarms/{serverFarm}?api-version=2014-11-01
