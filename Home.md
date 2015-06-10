@@ -6,6 +6,7 @@ Welcome to the ARMClient wiki.  Simply run `ARMClient.exe` to display usages.
 ### Resource Access
 Once token is acquired, it can be used to access any REST endpoints that support bearer token authentication (below).
   - Azure Resource Management (ARM - formally known as CSM)
+    - [Providers Apis](https://github.com/projectKudu/ARMClient/wiki/Providers-Apis)
     - [Resources Apis](https://github.com/projectKudu/ARMClient/wiki/Resources-Apis)
     - [Tenant Apis](https://github.com/projectKudu/ARMClient/wiki/Tenant-Apis)
     - [Subscription Apis](https://github.com/projectKudu/ARMClient/wiki/Subscription-Apis)
