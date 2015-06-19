@@ -13,6 +13,7 @@ Once token is acquired, it can be used to access any REST endpoints that support
     - [Resource Group Apis](https://github.com/projectKudu/ARMClient/wiki/Resource-Group-Apis)
     - [Web Hosting Plan Apis](https://github.com/projectKudu/ARMClient/wiki/Web-Hosting-Plan-Apis)
     - [Hosting Environment Apis (Mini/Private stamps)](https://github.com/projectKudu/ARMClient/wiki/Hosting-Environment-Apis)
+    - [Available Stacks Apis](https://github.com/projectKudu/ARMClient/wiki/AvailableStacks-Apis)
     - [Site Apis](https://github.com/projectKudu/ARMClient/wiki/Site-Apis)
     - [Site Config Apis](https://github.com/projectKudu/ARMClient/wiki/Site-Config-Apis)
     - [Site AppSetting Apis](https://github.com/projectKudu/ARMClient/wiki/Site-AppSetting-Apis)
