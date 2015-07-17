@@ -15,7 +15,7 @@ ARMClient.exe delete /subscriptions/{subscription}/resourceGroups/{resourceGroup
 
 - Install Site Extension for a subscription
 ```
-ARMClient.exe put /subscriptions/3311c62a-b237-4bbc-b13d-bc82be69e8da/resourceGroups/Default-Web-WestUS/providers/Microsoft.Web/sites/testsite101/siteextensions/filecounter?api-version={apiVersion} @payload.json
+ARMClient.exe put /subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{siteName}/siteextensions/{siteExtensionName}?api-version={apiVersion} @payload.json
 ```
 
 Example payload.json below
