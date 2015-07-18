@@ -1,4 +1,4 @@
-- Get user credential
+- Get user credential (note that the password is not included)
 ```
 ARMClient.exe get /providers/Microsoft.Web/publishingUsers/web?api-version=2014-11-01
 ```
