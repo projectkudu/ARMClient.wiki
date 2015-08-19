@@ -15,6 +15,7 @@ Once token is acquired, it can be used to access any REST endpoints that support
     - [Hosting Environment Apis (Mini/Private stamps)](https://github.com/projectKudu/ARMClient/wiki/Hosting-Environment-Apis)
     - [Available Stacks Apis](https://github.com/projectKudu/ARMClient/wiki/AvailableStacks-Apis)
     - [Site Apis](https://github.com/projectKudu/ARMClient/wiki/Site-Apis)
+    - [Site Slot Apis](https://github.com/projectKudu/ARMClient/wiki/SiteSlot-Apis)
     - [Site Config Apis](https://github.com/projectKudu/ARMClient/wiki/Site-Config-Apis)
     - [Site AppSetting Apis](https://github.com/projectKudu/ARMClient/wiki/Site-AppSetting-Apis)
     - [Site ConnectionString Apis](https://github.com/projectKudu/ARMClient/wiki/Site-ConnectionString-Apis)
