@@ -2,6 +2,7 @@
 ```
 ARMClient.exe login [PROD|DOGFOOD|MOONCAKE]
 ```
+Note: you can also set `ARMCLIENT_ENV` environment variable to `PROD`, `DOGFOOD` or `MOONCAKE` and simply `ARMClient.exe login`
 
 - Login with service principal.  See this [blog](http://blog.davidebbo.com/2014/12/azure-service-principal.html) on how to setup service principal.
 ```
