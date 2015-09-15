@@ -38,6 +38,12 @@ Once token is acquired, it can be used to access any REST endpoints that support
   - Kudu (SCM) Apis
     - [Kudu Apis](https://github.com/projectKudu/ARMClient/wiki/Kudu-Apis)
 
+  - VSO Apis
+    - [Profile Apis](https://github.com/projectKudu/ARMClient/wiki/Vso-Profile)
+    - [Account Apis](https://github.com/projectKudu/ARMClient/wiki/Vso-Account)
+    - [Repository Apis](https://github.com/projectKudu/ARMClient/wiki/Vso-Repository)
+    - [WebHook Apis](https://github.com/projectKudu/ARMClient/wiki/Vso-WebHook)
+
   - RDFE Apis (Legacy)
     - [Webspace Apis](https://github.com/projectKudu/ARMClient/wiki/RDFE-Webspace-Apis)
     - [Site Apis](https://github.com/projectKudu/ARMClient/wiki/RDFE-Site-Apis)
