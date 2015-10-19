@@ -19,7 +19,7 @@ AADClient.exe get-app {tenant} {appId}
 AADClient.exe add-cred {tenant} {appId} {secret}
 ```
 
-- Get Application (ServicePrincipal) JWT by Password Credential 
+- Get Application (ServicePrincipal) JWT by Secret 
 ```
 AADClient.exe spn {tenant} {appId} {secret}
 ```
