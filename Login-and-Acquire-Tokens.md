@@ -4,9 +4,14 @@ ARMClient.exe login [PROD|DOGFOOD|MOONCAKE]
 ```
 Note: you can also set `ARMCLIENT_ENV` environment variable to `PROD`, `DOGFOOD` or `MOONCAKE` and simply `ARMClient.exe login`
 
-- Login with service principal.  See this [blog](http://blog.davidebbo.com/2014/12/azure-service-principal.html) on how to setup service principal.
+- Login with service principal secret.  See this [blog](http://blog.davidebbo.com/2014/12/azure-service-principal.html) on how to setup service principal.
 ```
 ARMClient.exe spn [tenant] [appId] (appKey) 
+```
+
+- Login with service principal certificate.
+```
+ARMClient.exe spn [tenant] [appId] [pfxFile] (password) 
 ```
 
 - Login with username and password.  This only supports Org Id (non-MSA) account.
@@ -23,3 +28,9 @@ ARMClient.exe listcache
 ```
 ARMClient.exe clearcache
 ```
+
+- Switch token to different tenant.
+```
+ARMClient.exe token [tenant]
+```
+Note: Often times you want to get token to use for specific subscription.  Since subscriptions belong to tenant, you will need to switch to the owning tenant.  
