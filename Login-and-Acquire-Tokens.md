@@ -19,7 +19,7 @@ ARMClient.exe spn [tenant] [appId] [pfxFile] (password)
 ARMClient.exe upn [username] (password) 
 ```
 
-- List token cache (`%USERPROFILE%\.arm`)
+- List token cache
 ```
 ARMClient.exe listcache
 ```
