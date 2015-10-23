@@ -1,8 +1,8 @@
 - Login interactively
 ```
-ARMClient.exe login [PROD|DOGFOOD|MOONCAKE]
+ARMClient.exe login
 ```
-Note: you can also set `ARMCLIENT_ENV` environment variable to `PROD`, `DOGFOOD` or `MOONCAKE` and simply `ARMClient.exe login`
+Note: Set `ARMCLIENT_ENV` environment variable to `PROD` (default), `DOGFOOD` or `MOONCAKE` if you want to log in to different env.  After login successful, the tokens will be cached (encrypted) at `%USERPROFILE%\.arm` folder (or set `ARMCLIENT_CACHEPATH` to change the cache folder).
 
 - Login with service principal secret.  See this [blog](http://blog.davidebbo.com/2014/12/azure-service-principal.html) on how to setup service principal.
 ```
