@@ -21,6 +21,7 @@ Once token is acquired, it can be used to access any REST endpoints that support
     - [Site ConnectionString Apis](https://github.com/projectKudu/ARMClient/wiki/Site-ConnectionString-Apis)
     - [Site Operations APIs](https://github.com/projectKudu/ARMClient/wiki/Site-Operations-APIs)
     - [Site Extensions](https://github.com/projectkudu/ARMClient/wiki/Site-Extensions)
+    - [Site Deployment Status](https://github.com/projectkudu/ARMClient/wiki/Site-Deployment-Status)
     - [Premier Addons](https://github.com/projectkudu/ARMClient/wiki/Addons)
     - [Update User Credentials](https://github.com/projectKudu/ARMClient/wiki/Update-UserCredentials)
     - [Setup GitHub publishing to site](https://github.com/projectKudu/ARMClient/wiki/Setup-GitHub-publishing-to-Site)
