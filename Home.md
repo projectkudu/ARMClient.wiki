@@ -26,6 +26,7 @@ Once token is acquired, it can be used to access any REST endpoints that support
     - [Update User Credentials](https://github.com/projectKudu/ARMClient/wiki/Update-UserCredentials)
     - [Setup GitHub publishing to site](https://github.com/projectKudu/ARMClient/wiki/Setup-GitHub-publishing-to-Site)
     - [Setup External/Manual publishing to site](https://github.com/projectKudu/ARMClient/wiki/Link-ManualSourceControl)
+    - [Setup Other providers publishing to site](https://github.com/projectKudu/ARMClient/wiki/Link-OtherSourceControl)
     - [Deploy ARM template](https://github.com/projectKudu/ARMClient/wiki/Deploy-ARM-template)
     - [Rbac Policy Apis](https://github.com/projectKudu/ARMClient/wiki/Rbac-Policy-Apis)
     - [Quota Apis](https://github.com/projectKudu/ARMClient/wiki/ARM-Quota-Apis)
