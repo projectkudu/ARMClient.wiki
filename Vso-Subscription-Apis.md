@@ -32,6 +32,6 @@ There are three types of VSO accounts.
 
 To determine whether this VSO account is owned by OrgId or MSA account, look at the ARM token being used to call the api.  If the ARM token contains `idp` claim with `live.com` value, then this VSO account is owned by MSA account.  Otherwise, it is owned by OrgId account.
 
-For MSA account, if the `accountTenantId` contains Guid.Empty, then this VSO is owned by non AAD-backed MSA account.
+For MSA account, if the `accountTenantId` contains Guid.Empty, then this VSO account is owned by non AAD-backed MSA account.
 
 NOTE: For VSO account owned by non AAD-backed MSA account, when using VSO api such as [List Repositories](https://github.com/projectKudu/ARMClient/wiki/Vso-Repository-Apis), one must pass additional request header `X-VSS-ForceMsaPassThrough: true`.   Vice versa, the header must `not` be passed for AAD-backed MSA account or OrdId account.
