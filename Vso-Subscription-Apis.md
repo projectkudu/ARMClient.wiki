@@ -8,7 +8,7 @@ NOTE: the memberId is available via `X-VSS-UserData` response header (for instan
 
 #### - List accounts and subscriptions by memberId.
 ```
-ARMClient.exe get "https://app.vssps.visualstudio.com/_apis/Commerce/Subscription?providerNamespaceId=VisualStudioOnline&queryOnlyOwnerAccounts=false&inlcudeDisabledAccounts=false&includeMSAAccounts=true&mememberId=%memberId%"
+ARMClient.exe get "https://app.vssps.visualstudio.com/_apis/Commerce/Subscription?providerNamespaceId=VisualStudioOnline&queryOnlyOwnerAccounts=false&inlcudeDisabledAccounts=false&includeMSAAccounts=true&memberId=%memberId%"
 ```
 
 Below is excerpt from the response.
