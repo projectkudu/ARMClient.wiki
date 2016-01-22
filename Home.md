@@ -30,6 +30,7 @@ Once token is acquired, it can be used to access any REST endpoints that support
     - [Deploy ARM template](https://github.com/projectKudu/ARMClient/wiki/Deploy-ARM-template)
     - [Rbac Policy Apis](https://github.com/projectKudu/ARMClient/wiki/Rbac-Policy-Apis)
     - [Quota Apis](https://github.com/projectKudu/ARMClient/wiki/ARM-Quota-Apis)
+    - [Routine Apis](https://github.com/projectKudu/ARMClient/wiki/ARM-Routine-Apis)
 
   - AAD Graph Apis
     - [AADClient Tool](https://github.com/projectKudu/ARMClient/wiki/AADClient-Tool)
