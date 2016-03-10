@@ -46,7 +46,7 @@ Add more [ARM requests](https://github.com/projectkudu/ARMClient/wiki#azure-reso
 {subscription} and {apiVersion} are built in placehoder that you do not need to define.
 
 ```json
-Actioins": [
+Actions": [
         {
             "httpMethod": "GET",
             "name": "List Resource Groups",
