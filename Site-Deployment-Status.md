@@ -14,7 +14,7 @@ ARMClient.exe PUT /subscriptions/{subscription}/resourceGroups/{resourceGroup}/p
 ```
 
 Example payload.json below
-```json
+```javascript
 {
   "properties":{
      "status": 4,                                 // required, whether failed (3) or success (4) status
