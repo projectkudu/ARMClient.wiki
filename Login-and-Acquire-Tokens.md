@@ -4,6 +4,8 @@ ARMClient.exe login
 ```
 Note: Set `ARMCLIENT_ENV` environment variable to `PROD` (default), `DOGFOOD` or `MOONCAKE` if you want to log in to different env.  After login successful, the tokens will be cached (encrypted) at `%USERPROFILE%\.arm` folder (or set `ARMCLIENT_CACHEPATH` env to use different cache folder).
 
+Note: To login to specific tenant (such as Cloud Solutions Provider or CSP scenario), set `ARMCLIENT_TENANT` environment variable to the tenant you want to log on to.
+
 - Login with service principal secret.  See this [blog](http://blog.davidebbo.com/2014/12/azure-service-principal.html) on how to setup service principal.
 ```
 ARMClient.exe spn [tenant] [appId] (appKey) 
