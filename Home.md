@@ -51,6 +51,7 @@ Once token is acquired, it can be used to access any REST endpoints that support
     - [Azure Subscription Apis](https://github.com/projectKudu/ARMClient/wiki/Vso-Subscription-Apis)
 
   - RDFE Apis (Legacy)
+    - [Subscription Apis](https://github.com/projectKudu/ARMClient/wiki/RDFE-Subscription-Apis)
     - [Webspace Apis](https://github.com/projectKudu/ARMClient/wiki/RDFE-Webspace-Apis)
     - [Site Apis](https://github.com/projectKudu/ARMClient/wiki/RDFE-Site-Apis)
     - [Quota Apis](https://github.com/projectKudu/ARMClient/wiki/RDFE-Quota-Apis)
