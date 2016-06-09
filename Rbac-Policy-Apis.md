@@ -42,3 +42,8 @@ ARMClient.exe delete /subscriptions/{sub}/providers/Microsoft.Authorization/role
 ```
 ARMClient.exe get /subscriptions/{sub}/resourceGroups/{rg}/providers/Microsoft.Web/serverFarms/{name}/providers/microsoft.authorization/permissions?api-version=2015-07-01
 ```
+
+- List a given user permissions on all resources for a subscription.
+```
+ARMClient.exe get "/subscriptions/{sub}/providers/Microsoft.Authorization/roleAssignments?$filter=principalId eq '{oid}'&api-version=2015-07-01"
+```
