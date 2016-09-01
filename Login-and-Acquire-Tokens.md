@@ -6,7 +6,7 @@ Note: Set `ARMCLIENT_ENV` environment variable to `PROD` (default), `DOGFOOD` or
 
 Note: To login to specific tenant (such as Cloud Solutions Provider or CSP scenario), set `ARMCLIENT_TENANT` environment variable to the tenant you want to log on to.
 
-- Login with service principal secret.  See this [blog](http://blog.davidebbo.com/2014/12/azure-service-principal.html) on how to setup service principal.
+- Login with service principal secret.  See this [blog](https://azure.microsoft.com/en-us/documentation/articles/resource-group-authenticate-service-principal/) on how to setup service principal.
 ```
 ARMClient.exe spn [tenant] [appId] (appKey) 
 ```
