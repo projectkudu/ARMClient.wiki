@@ -39,6 +39,7 @@ Once token is acquired, it can be used to access any REST endpoints that support
     - [AADClient Tool](https://github.com/projectKudu/ARMClient/wiki/AADClient-Tool)
     - [Tenant Apis](https://github.com/projectKudu/ARMClient/wiki/AAD-Tenant-Apis)
     - [User Apis](https://github.com/projectKudu/ARMClient/wiki/AAD-User-Apis)
+    - [WebApps first party Jit](https://github.com/projectKudu/ARMClient/wiki/AAD-WebApps-Jit-Apis)
     - [Invite User Apis](https://github.com/projectKudu/ARMClient/wiki/AAD-Invite-User-Apis)
     - [Graph Api Reference](https://msdn.microsoft.com/en-us/library/azure/hh974476.aspx)
 
