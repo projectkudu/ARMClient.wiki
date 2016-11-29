@@ -25,6 +25,7 @@ Once token is acquired, it can be used to access any REST endpoints that support
     - [Site Deployment Status](https://github.com/projectkudu/ARMClient/wiki/Site-Deployment-Status)
     - [Premier Addons](https://github.com/projectkudu/ARMClient/wiki/Addons)
     - [Update User Credentials](https://github.com/projectKudu/ARMClient/wiki/Update-UserCredentials)
+    - [Update Source Control Tokens](https://github.com/projectKudu/ARMClient/wiki/Update-SourceControlTokens)
     - [Setup GitHub publishing to site](https://github.com/projectKudu/ARMClient/wiki/Setup-GitHub-publishing-to-Site)
     - [Setup External/Manual publishing to site](https://github.com/projectKudu/ARMClient/wiki/Link-ManualSourceControl)
     - [Setup Other providers publishing to site](https://github.com/projectKudu/ARMClient/wiki/Link-OtherSourceControl)
