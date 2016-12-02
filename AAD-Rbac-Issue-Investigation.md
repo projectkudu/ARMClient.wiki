@@ -14,7 +14,7 @@ ARMClient.exe token
 ARMClient.exe token %tid%
 
 // To see all tenants you belong to
-ARMClient.exe listcache
+ARMClient.exe get "https://management.azure.com/tenants?api-version=2014-04-01"
 
 // To get user details
 ARMClient.exe get "https://graph.windows.net/%tid%/users/%oid%?api-version=1.2-internal"
