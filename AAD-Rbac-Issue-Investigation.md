@@ -1,6 +1,6 @@
 - Overview
 
-Rbac (Role-Based Access Control) is an authorization mechanism to determine if a **user** is authorized to perform an **operation** a **resource**.  Let review each term.
+Rbac (Role-Based Access Control) is used to determine if a **user** can perform an **operation** on a **resource**.  Let review each term.
 
 - What is a user?
 
