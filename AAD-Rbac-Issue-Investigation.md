@@ -24,11 +24,11 @@ The authorization policy contains a description about what **users** can perform
   
 - What is a role definition?
 
-The **role definitions** describe what role can perform what operation.   For instance, "Web Site Contributors" role have full permissions to "WebApps resource type".
+A **role definition** describe what role can perform what operation.   For instance, "Web Site Contributors" role have full permissions to "WebApps resource type".
 
-- What is a role assignments?
+- What is a role assignment?
 
-The **role assignments** describe what users/groups belong to what roles for what resources (scope).  For instance, user with objectId "foo" belongs to "Web Site Contributors" role for "bar" resource.  In a way, it means a user "foo" has full permissions on "bar" WebApp resource.
+A **role assignment** describe what users/groups belong to what roles for what resources (scope).  For instance, user with objectId "foo" belongs to "Web Site Contributors" role for "bar" resource.  In a way, it means a user "foo" has full permissions on "bar" WebApp resource.
 
 A user can also be giving permissions via group.  For instance, a group with objectId "foo" belongs to "Web Site Contributors" role for "bar" resource.  In a way, it means any user in "foo" group has full permissions on "bar" WebApp resource.
 
