@@ -118,4 +118,6 @@ ARMClient.exe get "https://management.azure.com/subscriptions/%sub%/resourceGrou
 }
 ```
 
-   
+- Investigate issue
+
+First step, check if a user or groups that user belongs to is defined in role assignment.  If not, the permission will be denied.  If yes, check what role definition is associated for that assignment.  That will determine what permissions a user can do on what resource.   
