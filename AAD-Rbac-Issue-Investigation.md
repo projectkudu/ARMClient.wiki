@@ -30,6 +30,9 @@ ARMClient.exe post "https://graph.windows.net/%tid%/users/%oid%/getMemberGroups?
 
 // To get group details
 ARMClient.exe get "https://graph.windows.net/%tid%/groups/%oid%?api-version=1.2-internal"
+
+// To get group members
+ARMClient.exe get "https://graph.windows.net/%tid%/groups/%oid%/$links/members?api-version=1.2-internal"
 ```
 
 - What is an operation?
@@ -92,46 +95,27 @@ A **role assignment** describe what users/groups belong to what roles for what r
 
 A user can also be giving permissions via group.  For instance, a group with objectId "foo" belongs to "Web Site Contributors" role for "bar" resource.  In a way, it means any user in "foo" group has full permissions on "bar" WebApp resource.
 
-// To get role definitions for a resource
-ARMClient.exe get "https://management.azure.com/subscriptions/%sub%/resourceGroups/%rg%/providers/Microsoft.Web/sites/%site%/providers/Microsoft.Authorization/roleDefinitions?api-version=2015-07-01"
+```javascript
+// To get role assignments for a resource
+ARMClient.exe get "https://management.azure.com/subscriptions/%sub%/resourceGroups/%rg%/providers/Microsoft.Web/sites/%site%/providers/Microsoft.Authorization/roleAssignments?api-version=2015-07-01"
 
-// role definition sample for Website Contributor
+// role assignment sample
+// To interpret, the user or group (11b067db-6955-4cba-884a-012578e5bd5f) is a Website Contributor  for /subscriptions/abcdef26-e78f-41b7-9e94-df4e34ddcecd/resourceGroups/testrg resource group.
+// Looking at Website Contributor role, this user will have full permission to all WebApp resources under such resource group.
 {
-  "roleName": "Website Contributor",
-  "type": "BuiltInRole",
-  "description": "Lets you manage websites (not web plans), but not access to them.",
-  "assignableScopes": [
-    "/"
-  ],
-  "permissions": [
-    {
-      "actions": [
-        "Microsoft.Authorization/*/read",
-        "Microsoft.Insights/alertRules/*",
-        "Microsoft.Insights/components/*",
-        "Microsoft.ResourceHealth/availabilityStatuses/read",
-        "Microsoft.Resources/deployments/*",
-        "Microsoft.Resources/subscriptions/resourceGroups/read",
-        "Microsoft.Support/*",
-        "Microsoft.Web/certificates/*",
-        "Microsoft.Web/listSitesAssignedToHostName/read",
-        "Microsoft.Web/serverFarms/join/action",
-        "Microsoft.Web/serverFarms/read",
-        "Microsoft.Web/sites/*"
-      ],
-      "notActions": []
-    }
-  ],
-  "createdOn": "0001-01-01T08:00:00Z",
-  "updatedOn": "2016-05-31T23:14:06.5272742Z",
-  "createdBy": null,
-  "updatedBy": null
+  "properties": {
+    "roleDefinitionId": "/subscriptions/abcdef26-e78f-41b7-9e94-df4e34ddcecd/providers/Microsoft.Authorization/roleDefinitions/de139f84-1756-47ae-9be6-808fbbe84772", // Website Contributor
+    "principalId": "11b067db-6955-4cba-884a-012578e5bd5f", // this is user or group
+    "scope": "/subscriptions/abcdef26-e78f-41b7-9e94-df4e34ddcecd/resourceGroups/testrg", // resource
+    "createdOn": "2016-11-30T16:09:18.6938852Z",
+    "updatedOn": "2016-11-30T16:09:18.6938852Z",
+    "createdBy": "25fca160-1e0b-4d52-9a3a-3c7f0decba23",
+    "updatedBy": "25fca160-1e0b-4d52-9a3a-3c7f0decba23"
+  },
+  "id": "/subscriptions/4e1a6126-e78f-41b7-9e94-df4e34ddcecd/resourceGroups/testappdebug/providers/Microsoft.Authorization/roleAssignments/1e4b7da1-d6d3-4360-abc3-e16dd7b1077c",
+  "type": "Microsoft.Authorization/roleAssignments",
+  "name": "1e4b7da1-d6d3-4360-abc3-e16dd7b1077c"
 }
 ```
 
-
-
-
-
-
-      
+   
