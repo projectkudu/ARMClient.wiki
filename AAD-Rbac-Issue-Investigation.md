@@ -1,6 +1,6 @@
 - Overview
 
-Rbac (Role-Based Access Control) is used to determine if a **user** can perform an **operation** on a **resource**.  Let review each term.
+Rbac (Role-Based Access Control) is used to determine if a **user** can perform an **operation** on a **resource**.  Let review each terms.
 
 - What is a user?
 
@@ -22,7 +22,7 @@ ARMClient.exe get "https://graph.windows.net/%tid%/users/%oid%?api-version=1.2-i
 
 - What is a group?
 
-A group is an entity created under an AAD directory (aka. tenant or tid).   It has a set of properties like group name, etc.  It is uniquely identified by an **objectId** (guid); sometimes the term **principalId** is also used.  The group has members which are a collection of users.
+A group is an entity created under an AAD directory.   It has a set of properties like group name, etc.  It is uniquely identified by an **objectId**.  The group has members which is a collection of **users**.
 
 ```javascript
 // To see what groups a user belong to
@@ -91,7 +91,7 @@ ARMClient.exe get "https://management.azure.com/subscriptions/%sub%/resourceGrou
 
 - What is a role assignment?
 
-A **role assignment** describe what users/groups belong to what roles for what resources (scope).  For instance, user with objectId "foo" belongs to "Website Contributor" role for "bar" resource.  In a way, it means a user "foo" has full permissions on "bar" WebApp resource.
+A **role assignment** describe what **users/groups** belong to what role **definitions** for what **resources** (scope).  For instance, user with objectId "foo" belongs to "Website Contributor" role for "bar" resource.  In a way, it means a user "foo" has full permissions on "bar" WebApp resource.
 
 A user can also be giving permissions via group.  For instance, a group with objectId "foo" belongs to "Web Site Contributors" role for "bar" resource.  In a way, it means any user in "foo" group has full permissions on "bar" WebApp resource.
 
