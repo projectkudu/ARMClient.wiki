@@ -24,7 +24,16 @@ The authorization policy contains a description about what **users** can perform
   
 - What is a role definition?
 
-The authorization policy contains a description about what **users** can perform what **operations** on what **resources**.  Lacking of, a user will be denied access.  The policy is represented by **role definitions** and **role assignments**.
+The **role definitions** describe what role can perform what operation.   For instance, "Web Site Contributors" role have full permissions to "WebApps resource type".
+
+- What is a role assignments?
+
+The **role assignments** describe what users/groups belong to what roles for what resources (scope).  For instance, user with objectId "foo" belongs to "Web Site Contributors" role for "bar" resource.  In a way, it means a user "foo" has full permissions on "bar" WebApp resource.
+
+A user can also be giving permissions via group.  For instance, a group with objectId "foo" belongs to "Web Site Contributors" role for "bar" resource.  In a way, it means any user in "foo" group has full permissions on "bar" WebApp resource.
+
+
+
 
 
 
