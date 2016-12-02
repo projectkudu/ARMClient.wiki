@@ -1,6 +1,6 @@
 - Overview
 
-Rbac (Role-Based Access Control) is used to determine if a **user** can perform an **operation** on a **resource**.  Let review each terms.
+Rbac (Role-based access control) is used to determine if a **user** or **service principal** can perform an **operation** on a **resource**.  Let's review each terms.
 
 - What is a user?
 
@@ -20,9 +20,13 @@ ARMClient.exe listcache
 ARMClient.exe get "https://graph.windows.net/%tid%/users/%oid%?api-version=1.2-internal"
 ```
 
+- What is a service principal?
+
+A service principal is an entity created under an AAD directory's application.  It is uniquely identified by an **objectId** (guid).
+
 - What is a group?
 
-A group is an entity created under an AAD directory.   It has a set of properties like group name, etc.  It is uniquely identified by an **objectId**.  The group has members which is a collection of **users**.
+A group is an entity created under an AAD directory.   It has a set of properties like group name, etc.  It is uniquely identified by an **objectId**.  The group has members which is a collection of **users** or **service principals**.
 
 ```javascript
 // To see what groups a user belong to
@@ -41,7 +45,7 @@ The operation is an action; for instance, read, write etc.
 
 - What is a resource?
 
-In this context, the resource is an ARM resource identified by a url such as `https://management.azure.com/subscriptions/%sub%/resourceGroups/%rg%/providers/Microsoft.Web/sites/%site%`.
+In this context, the resource is an ARM resource identified by a url.  For instance, `https://management.azure.com/subscriptions/%sub%/resourceGroups/%rg%/providers/Microsoft.Web/sites/%site%` represents Azure WebApp resource.
 
 - What is a authorization policy?
 
@@ -91,9 +95,9 @@ ARMClient.exe get "https://management.azure.com/subscriptions/%sub%/resourceGrou
 
 - What is a role assignment?
 
-A **role assignment** describe what **users/groups** belong to what role **definitions** for what **resources** (scope).  For instance, user with objectId "foo" belongs to "Website Contributor" role for "bar" resource.  In a way, it means a user "foo" has full permissions on "bar" WebApp resource.
+A **role assignment** describe what **users/service principals/groups** belong to what **role definitions** for what **resources** (scope).  For instance, user with objectId "foo" belongs to "Website Contributor" role for "bar" resource.  In a way, it means a user "foo" has full permissions on "bar" WebApp resource.
 
-A user can also be giving permissions via group.  For instance, a group with objectId "foo" belongs to "Web Site Contributors" role for "bar" resource.  In a way, it means any user in "foo" group has full permissions on "bar" WebApp resource.
+A **user** or **service principal** can also be giving permissions via **group**.  For instance, a group with objectId "foo" belongs to "Web Site Contributors" role for "bar" resource.  In a way, it means any user in "foo" group has full permissions on "bar" WebApp resource.
 
 ```javascript
 // To get role assignments for a resource
