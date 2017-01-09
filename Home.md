@@ -43,7 +43,7 @@ Once token is acquired, it can be used to access any REST endpoints that support
     - [WebApps first party Jit](https://github.com/projectKudu/ARMClient/wiki/AAD-WebApps-Jit-Apis)
     - [Invite User Apis](https://github.com/projectKudu/ARMClient/wiki/AAD-Invite-User-Apis)
     - [Graph Api Reference](https://msdn.microsoft.com/en-us/library/azure/hh974476.aspx)
-    - [Debugging Rbac Issue](https://github.com/projectKudu/ARMClient/wiki/AAD-Rbac-Issue)
+    - [Debugging Rbac Issue](https://github.com/projectkudu/ARMClient/wiki/AAD-Rbac-Issue-Investigation)
 
   - Kudu (SCM) Apis
     - [Kudu Apis](https://github.com/projectKudu/ARMClient/wiki/Kudu-Apis)
