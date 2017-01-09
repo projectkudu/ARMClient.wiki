@@ -2,6 +2,14 @@
 
 Rbac (Role-based access control) is used to determine if a **user** or **service principal** can perform an **operation** on a **resource**.  Let's review each terms.
 
+- List current user permissions
+
+Before jumping to detail investigations, you may want to try to list the user permissions for the resource.  The authorization engine iterates and unions (**OR**) all matching role definitions.  If one of them is allowed, the end result is allowed (**independent** of role definition order).   Within a role definition, the **notActions** is checked first, if matched, it will result to NOT allowed.  Then, the **actions** is checked, if matched, it will result to allowed.   Other than that, it will result to NOT allowed.     
+
+```
+ARMClient.exe get "/subscriptions/%sub%/resourceGroups/%rg%/providers/Microsoft.Web/sites/%site%/providers/Microsoft.Authorization/permissions?api-version=2015-07-01"
+```
+
 - What is a user?
 
 A user is an entity created under an AAD directory (aka. tenant or tid).   It has a set of properties like name, first name, email, etc.  It is uniquely identified by an **objectId** (guid); sometimes the terms **oid** and **principalId** are also used.  The tenant, where user is originally created, is called **home** tenant.   The same user can be added to other tenants; in this case, it becomes **foriegn** entity.  The user is given different **objectId** for different tenant.
@@ -126,10 +134,3 @@ ARMClient.exe get "https://management.azure.com/subscriptions/%sub%/resourceGrou
 
 First step, check if a user or groups that user belongs to is defined in role assignment.  If not, the permission will be denied.  If yes, check what role definition is associated for that assignment.  That will determine what permissions a user can do on what resource.   
 
-- List current user permissions
-
-This should list all the user permissions for the resource.  The authorization engine iterates and unions (OR) all matching role definitions.  If one of them is allowed, the end result is allowed (independent of order).   Within a role definition, the notActions is checked first, if matched, it will result to NOT allowed.  Then, the actions is checked, if matched, it will result to allowed.   Other than that, it will result to NOT allowed.     
-
-```
-ARMClient.exe get "/subscriptions/%sub%/resourceGroups/%rg%/providers/Microsoft.Web/sites/%site%/providers/Microsoft.Authorization/permissions?api-version=2015-07-01"
-```
