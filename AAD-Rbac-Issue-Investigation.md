@@ -125,3 +125,11 @@ ARMClient.exe get "https://management.azure.com/subscriptions/%sub%/resourceGrou
 - Investigate issue
 
 First step, check if a user or groups that user belongs to is defined in role assignment.  If not, the permission will be denied.  If yes, check what role definition is associated for that assignment.  That will determine what permissions a user can do on what resource.   
+
+- List current user permissions
+
+This should list all the user permissions for the resource.  The authorization engine iterates and unions (OR) all matching role definitions.  If one of them is allowed, the end result is allowed (independent of order).   Within a role definition, the notActions is checked first, if matched, it will result to NOT allowed.  Then, the actions is checked, if matched, it will result to allowed.   Other than that, it will result to NOT allowed.     
+
+```
+ARMClient.exe get "/subscriptions/%sub%/resourceGroups/%rg%/providers/Microsoft.Web/sites/%site%/providers/Microsoft.Authorization/permissions?api-version=2015-07-01"
+```
