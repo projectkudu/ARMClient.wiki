@@ -7,7 +7,7 @@ ARMClient.exe get /providers/Microsoft.Web/sourceControls/GitHub?api-version=201
 
 - Update source control token (for instance, GitHub).
 ```
-ARMClient.exe put /providers/Microsoft.Web/sourceControls/GitHub?api-version=?api-version=2014-11-01 @payload.json
+ARMClient.exe put /providers/Microsoft.Web/sourceControls/GitHub?api-version=2014-11-01 @payload.json
 ```
 sample payload.json
 ```json
