@@ -17,3 +17,5 @@ sample payload.json
   }
 }
 ```
+
+Note that you'll need to have assigned the 'Windows Azure Service Management API' permissions to the service principal before making the call to update the 'SourceControlTokens'.
