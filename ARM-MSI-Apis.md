@@ -21,5 +21,6 @@ Example payload.json below
 }
 ```
 
+Once done, two additional environment variables (MSI_ENDPOINT and MSI_SECRET) will be available to the webapp.   Do use https://{scm_uri}/Env.cshtml to verify.
 
 
