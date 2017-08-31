@@ -21,6 +21,13 @@ Example payload.json below
 }
 ```
 
-Once done, two additional environment variables (MSI_ENDPOINT and MSI_SECRET) will be available to the webapp.   Do use https://{scm_uri}/Env.cshtml to verify.   These variable will be required for the webapp to get an MSI token.
+Once done, two additional environment variables (MSI_ENDPOINT and MSI_SECRET) will be available to the webapp.   Do use https://{scm_uri}/Env.cshtml to verify.   These variables will be used for the webapp to get an MSI token.
 
+## Get MSI Token
+
+It is a typical HTTP GET call to MSI_ENDPOINT.   MSI_ENDPOINT will be local endpoint with port acl-ed, meaning the call can only be made within the webapp.   A sample code can be found [here](https://github.com/suwatch/GetMSIToken).  Simply compile and copy the resulting GetMSIToken.exe to Kudu Console and run it.   The console should displayed the jwt token as well as other metadata.
+
+## Get MSI Token
+
+It is a typical HTTP GET call to MSI_ENDPOINT.   MSI_ENDPOINT will be local endpoint with port acl-ed, meaning the call can only be made within the webapp.   A sample code can be found [here](https://github.com/suwatch/GetMSIToken).  Simply compile and copy the resulting GetMSIToken.exe to Kudu Console and run it.   The console should displayed the jwt token as well as other metadata.
 
