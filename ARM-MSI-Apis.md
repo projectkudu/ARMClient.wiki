@@ -27,7 +27,9 @@ Once done, two additional environment variables (MSI_ENDPOINT and MSI_SECRET) wi
 
 It is a typical HTTP GET call to MSI_ENDPOINT.   MSI_ENDPOINT will be local endpoint with port acl-ed, meaning the call can only be made within the webapp.   A sample code can be found [here](https://github.com/suwatch/GetMSIToken).  Simply compile and copy the resulting GetMSIToken.exe to Kudu Console and run it.   The console should displayed the jwt token as well as other metadata.
 
-## Get MSI Token
+## Assign RBAC to MSI
 
-It is a typical HTTP GET call to MSI_ENDPOINT.   MSI_ENDPOINT will be local endpoint with port acl-ed, meaning the call can only be made within the webapp.   A sample code can be found [here](https://github.com/suwatch/GetMSIToken).  Simply compile and copy the resulting GetMSIToken.exe to Kudu Console and run it.   The console should displayed the jwt token as well as other metadata.
+In order to use the jwt token to access other resources, we need to give RBAC permission to those resources.  Simply navigate to RBAC or Access Control (IAM) blade of any resources and click Add.   Select the Role and type the name of MSI (in form of RN_{sitename}) and Save.
+
+You can use ARMClient to verify whether MSI token has access to the RBAC resource.   First set ARMCLIENT_TOKEN env with the jwt token from GET MSI Token section.  Then simply use ARMClient to call the ARM resource.
 
