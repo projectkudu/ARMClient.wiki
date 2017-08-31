@@ -1,6 +1,6 @@
 ## Overview
 
-A resource can be assigned an identity (Managed Service Identity or MSI) along the same line as an AAD application can be assigned a service principal.   This identity can be given RBAC to other resources in the same AAD tenant.   The resource can then acquire a bearer token to access other authorized resources.
+A resource can be assigned an identity (Managed Service Identity or MSI) along the same line as an AAD application can be assigned a service principal.   This identity can be given RBAC to other resources in the same AAD tenant.   The resource can then acquire a bearer token and use it to access other authorized resources.
 
 ## MSI provision
 
