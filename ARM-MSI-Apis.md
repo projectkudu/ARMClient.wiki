@@ -25,7 +25,7 @@ Once done, two additional environment variables (MSI_ENDPOINT and MSI_SECRET) wi
 
 ## Get MSI Token
 
-It is a typical HTTP GET call to MSI_ENDPOINT.   MSI_ENDPOINT will be local endpoint with port acl-ed, meaning the call can only be made from within a relevant webapp.   A sample code can be found [here](https://github.com/suwatch/GetMSIToken).  Simply compile and copy the resulting GetMSIToken.exe to Kudu Console and run it.   The console should displayed the jwt token as well as other metadata.
+It is a typical HTTP GET call to MSI_ENDPOINT.   MSI_ENDPOINT will be local endpoint with port acl-ed, meaning the call can only be made from within a relevant webapp.   A sample code can be found [here](https://github.com/suwatch/GetMSIToken).  Simply compile and copy the resulting GetMSIToken.exe to Kudu Console and run it.   The console should displayed the jwt token and its metadata.
 
 ## Assign RBAC to MSI
 
