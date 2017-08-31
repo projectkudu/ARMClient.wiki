@@ -29,7 +29,7 @@ It is a typical HTTP GET call to MSI_ENDPOINT.   MSI_ENDPOINT will be local endp
 
 ## Assign RBAC to MSI
 
-In order to use the jwt token to access other resources, we need to give RBAC permission to those resources.  Simply navigate to RBAC or Access Control (IAM) blade of any resources and click Add.   Select the Role and type the name of MSI (in form of RN_{sitename}) and Save.
+In order to use the jwt token to access other resources, we need to give RBAC permission to those resources.  Simply navigate to RBAC or Access Control (IAM) blade of any resources and click Add.   Select the Role and type the name of MSI which is in form of `RN_{sitename}` and Save.
 
 You can use ARMClient to verify whether MSI token has access to the RBAC resource.   First set ARMCLIENT_TOKEN env with the jwt token from GET MSI Token section.  Then simply use ARMClient to call the ARM resource.
 
