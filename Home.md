@@ -17,7 +17,6 @@ Once token is acquired, it can be used to access any REST endpoints that support
     - [Site Apis](https://github.com/projectKudu/ARMClient/wiki/Site-Apis)
     - [Site Slot Apis](https://github.com/projectKudu/ARMClient/wiki/Site-Slot-Apis)
     - [Site Config Apis](https://github.com/projectKudu/ARMClient/wiki/Site-Config-Apis)
-    - [Site Publishing Credential Apis](https://github.com/projectKudu/ARMClient/wiki/Site-Publishing-Credential-Apis)
     - [Site AppSetting Apis](https://github.com/projectKudu/ARMClient/wiki/Site-AppSetting-Apis)
     - [Site ConnectionString Apis](https://github.com/projectKudu/ARMClient/wiki/Site-ConnectionString-Apis)
     - [Site ApplicationLog Apis](https://github.com/projectKudu/ARMClient/wiki/Site-ApplicationLog-Apis)
