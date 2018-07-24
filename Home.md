@@ -23,7 +23,7 @@ Once token is acquired, it can be used to access any REST endpoints that support
     - [Site Operations APIs](https://github.com/projectKudu/ARMClient/wiki/Site-Operations-APIs)
     - [Site Extensions](https://github.com/projectkudu/ARMClient/wiki/Site-Extensions)
     - [Site Deployment Status](https://github.com/projectkudu/ARMClient/wiki/Site-Deployment-Status)
-    - [Site Publishing Credential](https://github.com/projectkudu/ARMClient/wiki/Site-Publishing-Credential)
+    - [Site Publishing Credentials](https://github.com/projectkudu/ARMClient/wiki/Site-Publishing-Credentials)
     - [Premier Addons](https://github.com/projectkudu/ARMClient/wiki/Addons)
     - [Update User Credentials](https://github.com/projectKudu/ARMClient/wiki/Update-UserCredentials)
     - [Update Source Control Tokens](https://github.com/projectKudu/ARMClient/wiki/Update-SourceControlTokens)
