@@ -5,7 +5,7 @@ ARMClient.exe post /{subscription}/resourceGroups/{resourceGroup}/providers/Micr
 
 - Update Site Publishing Credentials (**only work with api-version=2014-04-01**)
 ```
-ARMClient.exe put /{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/config/web?api-version=2014-11-01 @payload.json
+ARMClient.exe put /{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/config/web?api-version=2014-04-01 @payload.json
 ```
 Example payload.json below
 ```json
