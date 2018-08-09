@@ -38,6 +38,37 @@ Example payload.json below
 }
 ```
 
+- Stop Site
+```
+ARMClient.exe post /subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/stop?api-version=2014-11-01
+
+-OR-
+
+ARMClient.exe put /subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}?api-version=2014-11-01 @payload.json
+
+payload.json
+{
+  "location": "{location}",
+  "properties": { "State":"Running" }
+}
+```
+
+- Start Site
+```
+ARMClient.exe pst /subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}/start?api-version=2014-11-01
+
+-OR-
+
+ARMClient.exe put /subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}?api-version=2014-11-01 @payload.json
+
+payload.json
+{
+  "location": "{location}",
+  "properties": { "State":"Stopped" }
+}
+```
+
+
 - Delete Site
 ```
 ARMClient.exe delete /subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}?api-version=2014-11-01
