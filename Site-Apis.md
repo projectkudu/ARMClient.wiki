@@ -49,7 +49,7 @@ ARMClient.exe put /subscriptions/{subscription}/resourceGroups/{resourceGroup}/p
 payload.json
 {
   "location": "{location}",
-  "properties": { "State":"Running" }
+  "properties": { "State":"Stopped" }
 }
 ```
 
@@ -64,7 +64,7 @@ ARMClient.exe put /subscriptions/{subscription}/resourceGroups/{resourceGroup}/p
 payload.json
 {
   "location": "{location}",
-  "properties": { "State":"Stopped" }
+  "properties": { "State":"Running" }
 }
 ```
 
