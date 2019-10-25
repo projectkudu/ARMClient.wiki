@@ -8,6 +8,34 @@ ARMClient.exe get /subscriptions/{sub}/providers/Microsoft.Authorization?api-ver
 ARMClient.exe get /subscriptions/{sub}/providers/Microsoft.Authorization/roleDefinitions?api-version=2015-07-01
 ```
 
+- Add role definition
+```
+ARMClient.exe put /subscriptions/{sub}/providers/Microsoft.Authorization/roleDefinitions/{roleId}?api-version=2015-07-01  roledef.json
+```
+
+roledef.json sample below allowing all operations on Microsoft.ServiceFabric resources on a subscription.
+```json
+{
+  "type": "Microsoft.Authorization/roleDefinitions",
+  "properties": {
+    "roleName": "ACI Contributor Custom Role Definition",
+    "type": "CustomRole",
+    "description": "ACI Contributor Custom Role Definition",
+    "AssignableScopes": [
+      "/subscriptions/{sub}"
+    ],
+    "permissions": [
+      {
+        "actions": [
+          "Microsoft.ServiceFabric/*"
+        ],
+        "notActions": []
+      }
+    ]
+  },
+}
+```
+
 - Listing all role assignments.  This is where each users (principalId) is assigned to role definition id for specific resource scope.
 ```
 ARMClient.exe get /subscriptions/{sub}/providers/Microsoft.Authorization/roleAssignments?api-version=2015-07-01
