@@ -1,40 +1,35 @@
-- Login interactively
-```
-ARMClient.exe login
-```
-Note: To login to different envs, set `ARMCLIENT_ENV` environment variable to `PROD` (default), `DOGFOOD`, `FAIRFAX`, `BLACKFOREST`, `MOONCAKE` and [more](https://github.com/projectkudu/ARMClient/blob/master/ARMClient.Authentication/Contracts/AzureEnvironments.cs) before calling `ARMClient.exe login`.  
+## Overview
 
-After login successful, the tokens will be cached (encrypted) at `%USERPROFILE%\.arm` folder (or set `ARMCLIENT_CACHEPATH` env to use different cache folder).
+ARMClient defines [builtin configurations](https://github.com/projectkudu/ARMClient/blob/master/ARMClient.Authentication/ARMConfiguration.cs) for various environments such as `PROD` (default), `DOGFOOD`, `FAIRFAX`, `BLACKFOREST`, `MOONCAKE`.  To customize or, even, introduce a new environment, you simply need to add AppSettings or set Environment variables accordingly.  
 
-Note: To login to specific tenant (such as Cloud Solutions Provider or CSP scenario), set `ARMCLIENT_TENANT` environment variable to the tenant you want to log on to.
+## Required settings
 
-- Login with service principal secret.  See this [blog](https://azure.microsoft.com/en-us/documentation/articles/resource-group-authenticate-service-principal/) on how to setup service principal.
-```
-ARMClient.exe spn [tenant] [appId] (appKey) 
-```
+For instance, if one were to introduce a new environment called `MYENV`, ...
 
-- Login with service principal certificate.
-```
-ARMClient.exe spn [tenant] [appId] [pfxFile] (password) 
-```
+#### MYENV.AADLoginUrl
 
-- Login with username and password.  This only supports Org Id (non-MSA) account.
-```
-ARMClient.exe upn [username] (password) 
-```
+This represents the login url.
 
-- List token cache
-```
-ARMClient.exe listcache
-```
+#### MYENV.ARMUrl
 
-- Clear token cache
-```
-ARMClient.exe clearcache
-```
+This represents the ARM url.
 
-- Switch token to different tenant.
-```
-ARMClient.exe token [tenant]
-```
-Note: Often times you want to get token to use for specific subscription.  Since subscriptions belong to tenant, you will need to switch to the owning tenant.  
+#### MYENV.ARMResource
+
+This represents the ARM resource audience for which the token is acquired.
+
+#### MYENV.AADGraphUrl
+
+This represents the AAD Graph url as well as audience for which the token is acquired.
+
+## Optional settings
+
+Depending on resources, you may also specify below settings.
+
+#### MYENV.RDFEUrl
+
+This represents the RDFE url.
+
+#### MYENV.KeyVaultResource
+
+This represents the KeyVault Resource audience for which the token is acquired.
