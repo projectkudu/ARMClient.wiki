@@ -2,7 +2,7 @@
 ```
 ARMClient.exe login
 ```
-Note: To login to different envs, set `ARMCLIENT_ENV` environment variable to `PROD` (default), `DOGFOOD`, `FAIRFAX`, `BLACKFOREST`, `MOONCAKE` before calling `ARMClient.exe login`.   To customize or introduce a new environment, please see (ARMConfiguration)[https://github.com/projectkudu/ARMClient/wiki/ARMConfiguration].
+Note: To login to different envs, set `ARMCLIENT_ENV` environment variable to `PROD` (default), `DOGFOOD`, `FAIRFAX`, `BLACKFOREST`, `MOONCAKE` before calling `ARMClient.exe login`.   To customize or introduce a new environment, please see [ARMConfiguration](https://github.com/projectkudu/ARMClient/wiki/ARMConfiguration).
 
 After login successful, the tokens will be cached (encrypted) at `%USERPROFILE%\.arm` folder (or set `ARMCLIENT_CACHEPATH` env to use different cache folder).
 
