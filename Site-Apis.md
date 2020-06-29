@@ -46,10 +46,18 @@ ARMClient.exe post /subscriptions/{subscription}/resourceGroups/{resourceGroup}/
 
 ARMClient.exe put /subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{site}?api-version=2014-11-01 @payload.json
 
+// stop main (but not SCM) site
 payload.json
 {
   "location": "{location}",
   "properties": { "State":"Stopped" }
+}
+
+// stop both main and SCM sites
+payload.json
+{
+  "location": "{location}",
+  "properties": { "State":"Stopped", ScmSiteAlsoStopped: true } 
 }
 ```
 
