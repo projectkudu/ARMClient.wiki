@@ -18,16 +18,27 @@ ARMClient.exe delete /subscriptions/{subscription}/resourceGroups/{resourceGroup
 ARMClient.exe put /subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/sites/{siteName}/siteextensions/{siteExtensionName}?api-version={apiVersion} @payload.json
 ```
 
-Example payload.json below
+Example payload.json below which will install {siteExtensionName} published in nuget.org
 ```json
 {"properties":{}}
 ```
 
+To customize from a different gallery besides nuget.org.
 ```json
 {
   "properties":{
     "version": "0.0.1",
     "feed_url": "https://www.myget.org/F/siteextensions-test/"
+  }
+}
+```
+
+To install from nupkg directly
+```json
+{
+  "properties":{
+    "version": "0.0.1",
+    "packageUri": "https://mycdn.com/{siteExtensionName}.{siteExtensionVersion}.nupkg"
   }
 }
 ```
