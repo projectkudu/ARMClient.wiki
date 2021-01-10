@@ -65,10 +65,10 @@ ARMClient.exe post "/subscriptions/{subscription}/resourceGroups/{resourceGroup}
 
 ### Reboot a worker in the Web Hosting Plan
 ```
-ARMClient.exe post "/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/workers/{ipAddress_OR_computerName}/reboot?api-version=2014-11-01"
+ARMClient.exe post "/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/{planName}/workers/{ipAddress_OR_computerName}/reboot?api-version=2014-11-01"
 ```
 
 ### Delete Web Hosting Plan
 ```
-ARMClient.exe delete /subscriptions/{subscription}/providers/Microsoft.Web/serverFarms/{serverFarm}?api-version=2014-11-01
+ARMClient.exe delete /subscriptions/{subscription}/providers/Microsoft.Web/serverFarms/{planName}?api-version=2014-11-01
 ```
