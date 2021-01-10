@@ -1,19 +1,19 @@
-- List Web Hosting Plans for a subscription  (Web Hosting Plan is synonym Server Farm).
+### List Web Hosting Plans for a subscription  (Web Hosting Plan is synonym Server Farm).
 ```
 ARMClient.exe get /subscriptions/{subscription}/providers/Microsoft.Web/serverFarms?api-version=2014-11-01
 ```
 
-- List Web Hosting Plans for a resource group
+### List Web Hosting Plans for a resource group
 ```
 ARMClient.exe get /subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms?api-version=2014-11-01
 ```
 
-- Get Web Hosting Plan
+### Get Web Hosting Plan
 ```
 ARMClient.exe get /subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/{planName}?api-version=2014-11-01
 ```
 
-- Create Web Hosting Plan
+### Create Web Hosting Plan
 ```
 ARMClient.exe put /subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/{planName}?api-version=2014-11-01 @payload.json
 ```
@@ -31,7 +31,8 @@ Example payload.json to create Web Hosting Plan.
 }
 ```
 Note: `{hostingEnvironment}` if omitted, will create serverFarm on the cloud env.   Otherwise, it will create serverFarm in that hosting environment stamp.
-- Update Web Hosting Plan
+
+### Update Web Hosting Plan
 ```
 ARMClient.exe put /subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/{planName}?api-version=2014-11-01 @payload.json
 ```
@@ -46,7 +47,7 @@ Example payload.json file to set adminSiteName.
 }
 ```
 
-- List sites Web Hosting Plan
+### List sites Web Hosting Plan
 ```
 ARMClient.exe get "/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/{planName}/sites?api-version=2014-11-01"
 
@@ -57,19 +58,17 @@ Only non-running sites
 ARMClient.exe get "/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/{planName}/sites?api-version=2014-11-01&$filter=state ne 'running'"
 ```
 
-- Restart sites in the Web Hosting Plan
+### Restart sites in the Web Hosting Plan
 ```
 ARMClient.exe post "/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/{planName}/restartSites?api-version=2014-11-01&softRestart=True"
 ```
 
-- Reboot a worker in the Web Hosting Plan
+### Reboot a worker in the Web Hosting Plan
 ```
-ARMClient.exe post "/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/workers/10.0.0.11/reboot?api-version=2014-11-01"
-
-ARMClient.exe post "/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/workers/RD0003FF838405/reboot?api-version=2014-11-01"
+ARMClient.exe post "/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/workers/{ipAddress_OR_computerName}/reboot?api-version=2014-11-01"
 ```
 
-- Delete Web Hosting Plan
+### Delete Web Hosting Plan
 ```
 ARMClient.exe delete /subscriptions/{subscription}/providers/Microsoft.Web/serverFarms/{serverFarm}?api-version=2014-11-01
 ```
