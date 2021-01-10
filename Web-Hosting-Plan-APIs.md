@@ -62,6 +62,13 @@ ARMClient.exe get "/subscriptions/{subscription}/resourceGroups/{resourceGroup}/
 ARMClient.exe post "/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/{planName}/restartSites?api-version=2014-11-01&softRestart=True"
 ```
 
+- Reboot a worker in the Web Hosting Plan
+```
+ARMClient.exe post "/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/workers/10.0.0.11/reboot?api-version=2014-11-01"
+
+ARMClient.exe post "/subscriptions/{subscription}/resourceGroups/{resourceGroup}/providers/Microsoft.Web/serverFarms/workers/RD0003FF838405/reboot?api-version=2014-11-01"
+```
+
 - Delete Web Hosting Plan
 ```
 ARMClient.exe delete /subscriptions/{subscription}/providers/Microsoft.Web/serverFarms/{serverFarm}?api-version=2014-11-01
