@@ -89,3 +89,89 @@ ARMClient.exe put "/subscriptions/{sub}/resourceGroups/{rg}/providers/Microsoft.
   }
 }
 ```
+
+### Payload: Auto-Approved private link to Static Web App
+
+```json
+{
+  "location" : "{location}",
+  "properties": {
+    "subnet":
+      {
+        "id": "/subscriptions/{sub}/resourceGroups/{rg}/providers/Microsoft.Network/virtualNetworks/{vnet}/subnets/{subnet}"
+      },
+    "privateLinkServiceConnections" : [{
+        "name" : "{name}",
+        "properties" : {
+            "privateLinkServiceId" : "/subscriptions/{sub}/resourceGroups/{rg}/providers/Microsoft.Web/staticSites/{staticWebAppName}",
+            "groupIds" : [ "staticSites" ]
+        }
+    }]
+  }
+}
+```
+ 
+
+### Payload: Manually-Approved private link to Static Web App
+
+```json
+{
+  "location" : "{location}",
+  "properties": {
+    "subnet":
+      {
+        "id": "/subscriptions/{sub}/resourceGroups/{rg}/providers/Microsoft.Network/virtualNetworks/{vnet}/subnets/{subnet}"
+      },
+    "manualPrivateLinkServiceConnections" : [{
+        "name" : "{name}",
+        "properties" : {
+            "privateLinkServiceId" : "/subscriptions/{sub}/resourceGroups/{rg}/providers/Microsoft.Web/staticSites/{staticWebAppName}",
+            "groupIds" : [ "staticSites" ]
+        }
+    }]
+  }
+}
+```
+ 
+### Payload: Auto-Approved private link to App Service Slot
+
+```json
+{
+  "location" : "{location}",
+  "properties": {
+    "subnet":
+      {
+        "id": "/subscriptions/{sub}/resourceGroups/{rg}/providers/Microsoft.Network/virtualNetworks/{vnet}/subnets/{subnet}"
+      },
+    "privateLinkServiceConnections" : [{
+        "name" : "{name}",
+        "properties" : {
+            "privateLinkServiceId" : "/subscriptions/{sub}/resourceGroups/{rg}/providers/Microsoft.Web/sites/{site}",
+            "groupIds" : [ "sites-{slot}" ]
+        }
+    }]
+  }
+}
+```
+ 
+
+### Payload: Manully-Approved private link to App Service Slot
+
+```json
+{
+  "location" : "{location}",
+  "properties": {
+    "subnet":
+      {
+        "id": "/subscriptions/{sub}/resourceGroups/{rg}/providers/Microsoft.Network/virtualNetworks/{vnet}/subnets/{subnet}"
+      },
+    "manualPrivateLinkServiceConnections" : [{
+        "name" : "{name}",
+        "properties" : {
+            "privateLinkServiceId" : "/subscriptions/{sub}/resourceGroups/{rg}/providers/Microsoft.Web/sites/{site}",
+            "groupIds" : [ "sites-{slot}" ]
+        }
+    }]
+  }
+}
+```
