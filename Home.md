@@ -38,6 +38,7 @@ Once token is acquired, it can be used to access any REST endpoints that support
     - [Storage Apis](https://github.com/projectKudu/ARMClient/wiki/ARM-Storage-Apis)
     - [Functions Apis](https://github.com/projectKudu/ARMClient/wiki/ARM-Functions-Apis)
     - [MSI Apis](https://github.com/projectKudu/ARMClient/wiki/ARM-MSI-Apis)
+    - [PrivateLink Apis](https://github.com/projectKudu/ARMClient/wiki/ARM-PrivateLink-Apis)
 
   - AAD Graph Apis
     - [AADClient Tool](https://github.com/projectKudu/ARMClient/wiki/AADClient-Tool)
